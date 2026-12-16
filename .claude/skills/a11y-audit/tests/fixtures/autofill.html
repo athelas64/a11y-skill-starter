@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="sk"><head><meta charset="utf-8"><title>Autofill – test 1.3.5</title></head>
+<body><main><h1>Autofill</h1>
+<!-- search: not personal data, must not be a candidate -->
+<form role="search" action="/hladat"><label>Hľadať <input type="search" name="q"></label><button>Hľadať</button></form>
+<h2>Adresa</h2>
+<form id="address" action="/adresa" method="post">
+ <label>Meno <input id="a-name" name="fullname" autocomplete="name"></label>
+ <label>E-mail <input id="a-email" name="mail"></label>                      <!-- inferred -->
+ <label>Telefón <input id="a-tel" name="phone" autocomplete="off"></label>   <!-- off -->
+ <label>Ulica <input id="a-street" autocomplete="street-address"></label>
+ <label>Mesto <input id="a-city" name="city"></label>                        <!-- inferred -->
+ <label>PSČ <input id="a-zip" autocomplete="postal-code"></label>
+ <label>Prezývka <input id="a-nick" autocomplete="nickname"></label>          <!-- unfilled: no persona value -->
+ <button>Uložiť</button>
+</form>
+<h2>Platba</h2>
+<form id="card" action="/platba" method="post">
+ <label>Meno na karte <input id="c-name" autocomplete="cc-name"></label>
+ <label>Číslo karty <input id="c-number" autocomplete="cc-number"></label>
+ <label>Platnosť <input id="c-exp" autocomplete="cc-exp"></label>
+ <button>Zaplatiť</button>
+</form>
+</main></body></html>

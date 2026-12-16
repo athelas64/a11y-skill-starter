@@ -1,0 +1,82 @@
+{
+ "title": "Názov webového sídla",
+ "basecamp": {
+  "project": 0,
+  "todoset": 0,
+  "list_name": "Úvodný audit"
+ },
+ "groups": [
+  "Celé sídlo",
+  "Prihlásenie a registrácia",
+  "Hlavný proces",
+  "E-mailové notifikácie",
+  "Generované PDF dokumenty"
+ ],
+ "metadata": [
+  [
+   "Webové sídlo",
+   "Názov (prostredie)"
+  ],
+  [
+   "URL",
+   "[https://example.sk/](https://example.sk/)"
+  ],
+  [
+   "Typ",
+   "webové sídlo / webová aplikácia"
+  ],
+  [
+   "Druh auditu",
+   "hĺbkový – úvodný"
+  ],
+  [
+   "Spôsob testovania",
+   "automatizované (axe-core, IBM Equal Access, HTML_CodeSniffer, html-validate, Nu Html Checker) a manuálne (klávesnica, zameranie, zväčšenie a zalamovanie, rozostupy textu, kontrastné témy, strom prístupnosti)"
+  ],
+  [
+   "Operačný systém",
+   "Windows 11"
+  ],
+  [
+   "Prehliadač",
+   "Google Chrome"
+  ],
+  [
+   "Asistenčné technológie",
+   "uveďte iba to, čo sa naozaj použilo"
+  ],
+  [
+   "Aplikovaný štandard",
+   "WCAG 2.2 (úroveň AA), STN EN 301 549 v3.2.1"
+  ],
+  [
+   "Legislatívny rámec",
+   "{{LEGAL}}"
+  ],
+  [
+   "Stav",
+   "prebiehajúci, aktívny"
+  ],
+  [
+   "Dátum začiatku",
+   "1.1.2027"
+  ],
+  [
+   "Predpokladaný dátum ukončenia",
+   "{{END}}"
+  ]
+ ],
+ "fill": {
+  "LEGAL": "na doplnenie",
+  "END": "na doplnenie"
+ },
+ "list_notes": "list-notes.md",
+ "github": {
+  "repo": "owner/repo",
+  "parent": null,
+  "label": "accessibility",
+  "title_prefix": "(Claude) ",
+  "strip_prefix": "Accessibility: ",
+  "footer": "Zistenie z auditu prístupnosti (Claude · Accessibility Doctors), <dátum>. Prostredie a nástroje: …"
+ }
+}

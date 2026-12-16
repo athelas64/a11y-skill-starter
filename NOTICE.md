@@ -1,5 +1,18 @@
 # Third-party material
 
+The licence of this project (CC BY-NC 4.0) covers only the author's own work. The material below keeps its own terms. All
+paths start at `.claude/skills/`.
+
+| Material | Where | Terms |
+|---|---|---|
+| NVDA User Guide and Commands Quick Reference, English and Slovak, converted to Markdown, with the key list and index made from them. © NVDA contributors | `a11y-nvda/references/nvda/` | GNU General Public License 2 or later: `a11y-nvda/references/nvda/COPYING.md`. Source: <https://github.com/nvaccess/nvda> |
+| EU directives 2016/2102 (WAD) and 2019/882 (EAA), Commission Implementing Decision 2018/1523. © European Union | `a11y-audit/references/legal/eu-*`, `a11y-statement/references/templates/eu-*` | Reuse allowed with the source named (Commission Decision 2011/833/EU). Source: <https://eur-lex.europa.eu/>. Only the Official Journal is authentic |
+| Slovak acts 95/2019, 78/2020 and 351/2022 Z. z. | `a11y-audit/references/legal/sk-*` | Legal texts are not protected by copyright (§ 5 of act 185/2015 Z. z.). Source: <https://www.slov-lex.sk/> |
+| Model accessibility statement of MIRRI SR | `a11y-statement/references/templates/mirri-*` | Published by the Ministry of Investments, Regional Development and Informatization of the Slovak Republic for public bodies: <https://mirri.gov.sk/> |
+| Numbers and titles of the clauses of ETSI EN 301 549 V3.2.1. © ETSI, CEN, CENELEC 2021 | `a11y-audit/references/en301549-v3.2.1.json` | A list for finding your way in the standard. The standard itself is not here: ETSI does not allow copies. [Read it at ETSI](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf), free of charge |
+| Slovak names of the WCAG criteria, from the [candidate Slovak translation of WCAG 2.1](https://s3.eu-central-1.amazonaws.com/w3c-wcag-2.1-sk/index.html) (MIRRI SR and Comenius University) | `a11y-review/scripts/gh_bodies.py` | W3C Document License. Not an official W3C translation |
+| Accessibility statement template of the Nordic Accessibility Community Group | `a11y-statement/references/templates/nordic-eaa-en.md` | MIT: `nordic-eaa-LICENSE.txt` in the same folder |
+
 ## W3C
 
 `.claude/skills/a11y-check/references/wcag.json` contains the names of the WCAG 2.2 success criteria and the titles of the

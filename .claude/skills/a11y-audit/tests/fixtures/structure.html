@@ -1,0 +1,59 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Štruktúra – fixture</title><link rel="stylesheet" href="_base.css">
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ol-flat{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ol-flat li{display:flex;flex-direction:column}
+.num{font-size:40px;font-weight:700;color:#1d70b8}
+.eyebrow{text-transform:uppercase;font-size:12px;font-weight:700;color:#1d70b8}
+.sw{display:inline-block;width:12px;height:12px}
+.legend .item{display:inline-flex;gap:6px;align-items:center;margin-right:12px}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.label{text-transform:uppercase;font-weight:700;font-size:13px;color:#1d70b8}
+</style></head><body>
+<!-- an audited site 2026-10-05/06 (findings 11, 27–31, user's miss review): numbers hidden from AT, ordered content as ul,
+     parallel cards not in lists, colour legend without text alternatives, status label outside the heading,
+     eyebrow labels, landmark named with a non-standard term, „Mapa stránky“ link -->
+<header><nav aria-label="Hlavná navigácia"><ul><li><a href="structure.html">Domov</a></li><li><a href="#k">Kontakt</a></li></ul></nav></header>
+<main id="main">
+<nav aria-label="Drobková navigácia" id="crumbs"><ol><li><a href="structure.html">Domov</a></li><li>Štruktúra</li></ol></nav>
+<h1>Štruktúra</h1>
+
+<p class="eyebrow" id="eb">Postup</p>
+<h2>Ako si rezervovať miesto</h2>
+<ol class="ol-flat" id="ol-hidden">
+  <li><span class="num" aria-hidden="true">1</span><h3>Stiahnite aplikáciu</h3><p>V obchode s aplikáciami.</p></li>
+  <li><span class="num" aria-hidden="true">2</span><h3>Vyhľadajte termín</h3><p>Zadajte odchod a cieľ.</p></li>
+  <li><span class="num" aria-hidden="true">3</span><h3>Zaplaťte</h3><p>Kartou alebo mobilom.</p></li>
+</ol>
+<ol id="ol-good"><li><span aria-hidden="true">1</span> Prvý</li><li><span aria-hidden="true">2</span> Druhý</li><li><span aria-hidden="true">3</span> Tretí</li></ol>
+<ul id="ul-numbered"><li>1. Otvorte aplikáciu</li><li>2. Vyhľadajte termín</li><li>3. Zaplaťte</li></ul>
+<div class="grid" id="steps-hidden">
+  <div><span class="num" aria-hidden="true">1</span><h3>Otvorte</h3></div>
+  <div><span class="num" aria-hidden="true">2</span><h3>Vyhľadajte</h3></div>
+  <div><span class="num" aria-hidden="true">3</span><h3>Kúpte</h3></div>
+</div>
+
+<h2>Druhy lístkov</h2>
+<div class="grid" id="cards-article">
+  <article><h3>Jednorazový</h3><p>Pre jeden spoj.</p></article>
+  <article><h3>Časový</h3><p>Na 15 až 120 minút.</p></article>
+  <article><h3>Zľavnený</h3><p>Pre študentov a seniorov.</p></article>
+</div>
+<div class="grid" id="cards-div">
+  <div><h3>Vlak</h3><p>Vnútroštátne spoje.</p></div>
+  <div><h3>Autobus</h3><p>Prímestské linky.</p></div>
+  <div><h3>MHD</h3><p>Mestská doprava.</p></div>
+</div>
+<ul class="grid" id="cards-ul" style="list-style:none;padding:0">
+  <li><h3>Bratislava</h3><p>Plná dostupnosť.</p></li>
+  <li><h3>Trnava</h3><p>Plná dostupnosť.</p></li>
+  <li><h3>Prešov</h3><p>Čiastočná dostupnosť.</p></li>
+</ul>
+
+<h2>Dostupnosť</h2>
+<div class="legend" id="legend"><span class="item"><span class="sw" style="background:#1d70b8" aria-hidden="true"></span>Plná dostupnosť</span><span class="item"><span class="sw" style="background:#f47738" aria-hidden="true"></span>Čiastočná dostupnosť</span></div>
+<div class="legend" id="legend-good"><span class="item"><span class="sw" style="background:#1d70b8" role="img" aria-label="modrá"></span>Plné</span><span class="item"><span class="sw" style="background:#f47738" role="img" aria-label="oranžová"></span>Čiastočné</span></div>
+<article id="region-card"><div class="card-head"><h3 id="region-h">Bratislavský kraj</h3><span class="label">plná dostupnosť</span></div><p>Pobočky v kraji.</p></article>
+<article id="region-good"><div class="card-head"><h3 id="region-good-h">Žilinský kraj<span class="sr-only">, plná dostupnosť</span></h3></div><p>Pobočky v kraji.</p></article>
+<p><a href="#mapa">Mapa stránky</a></p>
+</main></body></html>

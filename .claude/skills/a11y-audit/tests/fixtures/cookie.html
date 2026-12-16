@@ -1,0 +1,10 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Cookies – fixture</title><link rel="stylesheet" href="_base.css">
+<style>#cb{position:fixed;left:0;right:0;bottom:0;background:#111827;color:#fff;padding:16px}#cb button{margin-right:8px}</style>
+<script src="vendor/cdn.userway.org-widget.js"></script></head><body>
+<main><h1>Cookies</h1><p><a href="#a">Odkaz 1</a> <a href="#b">Odkaz 2</a></p></main>
+<div id="cb"><p>Používame súbory cookie na analýzu návštevnosti.</p><button type="button" id="acc">Prijať všetko</button><button type="button" id="rej">Odmietnuť</button></div>
+<script>
+document.cookie='_ga=GA1.1.123;path=/'; // set before any choice
+document.getElementById('rej').onclick=()=>{document.getElementById('cb').hidden=true}; // not remembered
+document.getElementById('acc').onclick=()=>{document.cookie='consent=all;path=/';document.getElementById('cb').hidden=true};
+</script></body></html>

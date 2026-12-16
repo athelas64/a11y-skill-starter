@@ -1,0 +1,61 @@
+{
+  "about": "A sample NVDA test of the practice page. Read 'do' to perform the step by hand, with any screen reader. The driver uses 'keys'. Copy this file to make your own test.",
+  "fields": {
+    "page": "a file in this project, or a whole address starting with https://",
+    "title": "words the window title must contain; the driver warns when it does not",
+    "do": "the step in plain words",
+    "keys": "the keys, as NVDA names them: tab, shift+tab, enter, control+home, NVDA+t, h (next heading), g (next image), k (next link), f (next form field), b (next button)",
+    "repeat": "press the keys this many times; it stops by itself at 'no next ...'",
+    "until": "stop when NVDA says this. If it never does, the scenario ends there, so no later key lands in the wrong place",
+    "record": "what to write down",
+    "expect": "what a person should hear on a good page"
+  },
+  "site": "",
+  "round": "first",
+  "browsers": ["chrome"],
+  "scenarios": [
+    {
+      "id": "S01-headings",
+      "why": "Can you get an overview of the page from its headings? (1.3.1)",
+      "page": "demo/broken.html",
+      "title": "Campus Bikes",
+      "steps": [
+        { "do": "Go to the top of the page.", "keys": ["control+home"], "record": "the first thing NVDA says" },
+        { "do": "Jump from heading to heading until there are no more.", "keys": ["h"], "repeat": 8, "record": "every heading with its level", "expect": "four headings: Borrow a bike, Where to find us, Opening hours, Book a bike" }
+      ]
+    },
+    {
+      "id": "S02-images",
+      "why": "Do the images say what they show? (1.1.1)",
+      "page": "demo/broken.html",
+      "title": "Campus Bikes",
+      "steps": [
+        { "do": "Go to the top of the page.", "keys": ["control+home"] },
+        { "do": "Jump from image to image.", "keys": ["g"], "repeat": 4, "record": "what NVDA says for each image", "expect": "the map is described in words; the decorative bike is skipped" }
+      ]
+    },
+    {
+      "id": "S03-links",
+      "why": "Do the links make sense on their own? (2.4.4)",
+      "page": "demo/broken.html",
+      "title": "Campus Bikes",
+      "steps": [
+        { "do": "Go to the top of the page.", "keys": ["control+home"] },
+        { "do": "Jump from link to link.", "keys": ["k"], "repeat": 3, "record": "the text of each link", "expect": "each link says where it leads" }
+      ]
+    },
+    {
+      "id": "S04-form",
+      "why": "Can you book a bike? (4.1.2, 2.1.1)",
+      "page": "demo/broken.html",
+      "title": "Campus Bikes",
+      "steps": [
+        { "do": "Go to the top of the page.", "keys": ["control+home"] },
+        { "do": "Jump from form field to form field.", "keys": ["f"], "repeat": 5, "record": "the name and type of each field", "expect": "Name, edit, required; Phone, edit; Book, button" },
+        { "do": "Go back to the top.", "keys": ["control+home"] },
+        { "do": "Look for the Book button.", "keys": ["b"], "repeat": 3, "until": "Book", "record": "whether the button is found at all", "expect": "Book, button" },
+        { "do": "Press it.", "keys": ["enter"], "record": "whether NVDA announces that something happened" }
+      ]
+    }
+  ]
+}

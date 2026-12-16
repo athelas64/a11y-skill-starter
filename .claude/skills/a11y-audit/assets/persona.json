@@ -1,0 +1,9 @@
+{
+ "_doc": "Fictitious test persona for autofill and form tests. Never replace with real data. Card = the public Visa test number.",
+ "name": "Ján Testovací", "given-name": "Ján", "family-name": "Testovací",
+ "email": "jan.testovaci@example.com", "tel": "+421900000000",
+ "organization": "Testovacia organizácia, s. r. o.",
+ "street-address": "Testovacia 1", "address-level2": "Bratislava", "postal-code": "811 01", "country": "SK", "country-name": "Slovensko",
+ "bday": "1980-01-01",
+ "cc-name": "JAN TESTOVACI", "cc-number": "4111111111111111", "cc-exp-month": "12", "cc-exp-year": "2030", "cc-csc": "123"
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test prepínania jazyka pre NVDA</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; margin: 2rem; max-width: 46rem; color: #0b0c0c; background: #fff; }
+  .case { margin: 0 0 1rem; padding: .5rem .75rem; border-left: 4px solid #1d70b8; }
+  .bad { border-left-color: #d4351c; }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Test prepínania jazyka</h1>
+<p>Každý odsek začína číslom testu v slovenčine. Očakávanie je uvedené v kóde pri odseku.</p>
+
+<!-- 1: no switch expected -->
+<p class="case">Test 1. Toto je slovenský text bez atribútu jazyka. Prepnutie sa neočakáva.</p>
+
+<!-- 2: correct switch to English -->
+<p class="case">Test 2. <span lang="en">This sentence is in English and is correctly marked as English.</span></p>
+
+<!-- 3: INAPPROPRIATE switch: Slovak text marked as English  -->
+<p class="case bad">Test 3. <span lang="en">Prihláste sa alebo si vytvorte nový účet.</span></p>
+
+<!-- 4: MISSING switch: English text without lang (3.1.2) -->
+<p class="case bad">Test 4. This English sentence has no language attribute and is read with the Slovak voice.</p>
+
+<!-- 5: correct switch to Czech -->
+<p class="case">Test 5. <span lang="cs">Tato věta je česky a je správně označená jako čeština.</span></p>
+
+<!-- 6: INVALID code cz (country code, not a language) -->
+<p class="case bad">Test 6. <span lang="cz">Tato věta je česky, ale má neplatný kód jazyka cz.</span></p>
+
+<!-- 7: correct switch to Ukrainian -->
+<p class="case">Test 7. <span lang="uk">Це речення українською мовою і правильно позначене.</span></p>
+
+<!-- 8: INVALID code ua (country code, not a language) -->
+<p class="case bad">Test 8. <span lang="ua">Це речення українською, але має недійсний код мови ua.</span></p>
+
+<!-- 9: correct switch to German, and dialect en-GB vs en-US -->
+<p class="case">Test 9. <span lang="de">Dieser Satz ist auf Deutsch.</span> <span lang="en-GB">Colour, centre and programme.</span> <span lang="en-US">Color, center and program.</span></p>
+
+<!-- 10: language switcher links (each name in its own language) -->
+<nav aria-label="Jazyky">
+<ul>
+  <li><a href="#" lang="sk" hreflang="sk">slovenčina</a></li>
+  <li><a href="#" lang="en" hreflang="en">English</a></li>
+  <li><a href="#" lang="hu" hreflang="hu">magyar</a></li>
+  <li><a href="#" lang="uk" hreflang="uk">українська</a></li>
+</ul>
+</nav>
+<p class="case">Test 11. Koniec testu.</p>
+</main>
+</body>
+</html>

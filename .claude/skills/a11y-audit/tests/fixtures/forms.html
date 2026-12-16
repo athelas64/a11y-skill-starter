@@ -1,0 +1,10 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Formuláre – fixture</title><link rel="stylesheet" href="_base.css"></head><body><main>
+<h1>Registrácia</h1>
+<form id="f-bad">
+  <label for="m">Meno *</label> <input id="m" name="meno" type="text">
+  <label for="e">E-mail *</label> <input id="e" name="email" type="email">
+  <label for="t">Telefón</label> <input id="t" name="telefon" type="tel" autocomplete="phone">
+  <label for="p">Heslo *</label> <input id="p" name="pass" type="password" minlength="12" pattern="(?=.*\d).{12,}" onpaste="return false">
+  <button type="submit">Registrovať</button>
+</form>
+</main></body></html>

@@ -1,0 +1,26 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Rozbaľovanie – fixture</title><link rel="stylesheet" href="_base.css">
+<style>.menu{position:absolute;background:#fff;border:1px solid #6a7282;padding:4px}.rel{position:relative;display:inline-block;margin:8px}[hidden]{display:none!important}</style></head><body><main>
+<h1>Rozbaľovanie</h1>
+<button type="button" id="acc-bad" onclick="document.getElementById('p1').hidden=!document.getElementById('p1').hidden">Zobraziť dokument</button>
+<div id="p1" hidden><p>Obsah dokumentu, ktorý sa zobrazí.</p></div>
+<button type="button" id="acc-good" aria-expanded="false" aria-controls="p2" onclick="var p=document.getElementById('p2');p.hidden=!p.hidden;this.setAttribute('aria-expanded',String(!p.hidden))">Rozšírené nastavenia</button>
+<div id="p2" hidden><p>Rozšírené nastavenia.</p></div>
+<div class="rel" id="lang-wrap">
+  <button type="button" id="lang-bad" aria-expanded="false" aria-controls="lm1">Jazyk: Slovenčina</button>
+  <div class="menu" id="lm1" hidden><button type="button">English</button><button type="button">Slovenčina</button></div>
+</div>
+<div class="rel" id="menu-wrap">
+  <button type="button" id="menu-good" aria-expanded="false" aria-controls="lm2" aria-haspopup="true">Možnosti</button>
+  <div class="menu" id="lm2" hidden><button type="button">Prvá</button><button type="button">Druhá</button></div>
+</div>
+<div role="button" tabindex="0" id="click-only" onclick="document.getElementById('p3').hidden=!document.getElementById('p3').hidden">Doklady o pobyte</div>
+<div id="p3" hidden><p>Zoznam dokladov.</p></div>
+</main>
+<script>
+const lb=document.getElementById('lang-bad'), lm=document.getElementById('lm1');
+lb.onclick=()=>{lm.hidden=!lm.hidden;lb.setAttribute('aria-expanded',String(!lm.hidden))};
+document.getElementById('lang-wrap').addEventListener('keydown',e=>{if(e.key==='Escape'){lm.hidden=true;lb.setAttribute('aria-expanded','false')}}); // focus not returned
+const mg=document.getElementById('menu-good'), m2=document.getElementById('lm2');
+mg.onclick=()=>{m2.hidden=!m2.hidden;mg.setAttribute('aria-expanded',String(!m2.hidden))};
+document.getElementById('menu-wrap').addEventListener('keydown',e=>{if(e.key==='Escape'&&!m2.hidden){m2.hidden=true;mg.setAttribute('aria-expanded','false');mg.focus()}});
+</script></body></html>

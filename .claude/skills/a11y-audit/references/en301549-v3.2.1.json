@@ -1,0 +1,4055 @@
+{
+ "standard": "ETSI EN 301 549 V3.2.1 (2021-03)",
+ "source": "en_301549v030201p.pdf",
+ "note": "Titles from the table of contents; wad_web/wad_mobile = Annex A Table A.1/A.2.",
+ "clauses": [
+  {
+   "id": "4",
+   "title": "Functional performance",
+   "page": 20,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.1",
+   "title": "Meeting functional performance statements",
+   "page": 20,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2",
+   "title": "Functional performance statements",
+   "page": 20,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.1",
+   "title": "Usage without vision",
+   "page": 20,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.2",
+   "title": "Usage with limited vision",
+   "page": 20,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.3",
+   "title": "Usage without perception of colour",
+   "page": 21,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.4",
+   "title": "Usage without hearing",
+   "page": 21,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.5",
+   "title": "Usage with limited hearing",
+   "page": 21,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.6",
+   "title": "Usage with no or limited vocal capability",
+   "page": 21,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.7",
+   "title": "Usage with limited manipulation or strength",
+   "page": 21,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.8",
+   "title": "Usage with limited reach",
+   "page": 22,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.9",
+   "title": "Minimize photosensitive seizure triggers",
+   "page": 22,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.10",
+   "title": "Usage with limited cognition, language or learning",
+   "page": 22,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "4.2.11",
+   "title": "Privacy",
+   "page": 22,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5",
+   "title": "Generic requirements",
+   "page": 23,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1",
+   "title": "Closed functionality",
+   "page": 23,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.1",
+   "title": "Introduction (informative)",
+   "page": 23,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.2",
+   "title": "General",
+   "page": 23,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.2.1",
+   "title": "Closed functionality",
+   "page": 23,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.2.2",
+   "title": "Assistive technology",
+   "page": 23,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3",
+   "title": "Non-visual access",
+   "page": 23,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.1",
+   "title": "Audio output of visual information",
+   "page": 23,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.2",
+   "title": "Auditory output delivery including speech",
+   "page": 23,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.3",
+   "title": "Auditory output correlation",
+   "page": 24,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.4",
+   "title": "Speech output user control",
+   "page": 24,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.5",
+   "title": "Speech output automatic interruption",
+   "page": 24,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.6",
+   "title": "Speech output for non-text content",
+   "page": 24,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.7",
+   "title": "Speech output for video information",
+   "page": 24,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.8",
+   "title": "Masked entry",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.9",
+   "title": "Private access to personal data",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.10",
+   "title": "Non-interfering audio output",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.11",
+   "title": "Private listening volume",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.12",
+   "title": "Speaker volume",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.13",
+   "title": "Volume reset",
+   "page": 25,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.14",
+   "title": "Spoken languages",
+   "page": 26,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.15",
+   "title": "Non-visual error identification",
+   "page": 26,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.3.16",
+   "title": "Receipts, tickets, and transactional outputs",
+   "page": 26,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.4",
+   "title": "Functionality closed to text enlargement",
+   "page": 26,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.5",
+   "title": "Visual output for auditory information",
+   "page": 27,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.6",
+   "title": "Operation without keyboard interface",
+   "page": 27,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.6.1",
+   "title": "Closed functionality",
+   "page": 27,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.6.2",
+   "title": "Input focus",
+   "page": 28,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.1.7",
+   "title": "Access without speech",
+   "page": 28,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.2",
+   "title": "Activation of accessibility features",
+   "page": 28,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "features",
+   "condition_text": "the ICT has documented accessibility features"
+  },
+  {
+   "id": "5.3",
+   "title": "Biometrics",
+   "page": 28,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "biometrics",
+   "condition_text": "the ICT uses biological characteristics (biometrics)"
+  },
+  {
+   "id": "5.4",
+   "title": "Preservation of accessibility information during conversion",
+   "page": 28,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "conversion",
+   "condition_text": "the ICT converts information or communication (e.g. stamps or converts documents)"
+  },
+  {
+   "id": "5.5",
+   "title": "Operable parts",
+   "page": 28,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.5.1",
+   "title": "Means of operation",
+   "page": 28,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.5.2",
+   "title": "Operable parts discernibility",
+   "page": 28,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.6",
+   "title": "Locking or toggle controls",
+   "page": 29,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "5.6.1",
+   "title": "Tactile or auditory status",
+   "page": 29,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.6.2",
+   "title": "Visual status",
+   "page": 29,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.7",
+   "title": "Key repeat",
+   "page": 29,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.8",
+   "title": "Double-strike key acceptance",
+   "page": 29,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "5.9",
+   "title": "Simultaneous user actions",
+   "page": 29,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "6",
+   "title": "ICT with two-way voice communication",
+   "page": 30,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.1",
+   "title": "Audio bandwidth for speech",
+   "page": 30,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2",
+   "title": "Real-Time Text (RTT) functionality",
+   "page": 30,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.1",
+   "title": "RTT provision",
+   "page": 30,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.1.1",
+   "title": "RTT communication",
+   "page": 30,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.1.2",
+   "title": "Concurrent voice and text",
+   "page": 30,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.2",
+   "title": "Display of RTT",
+   "page": 31,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.2.1",
+   "title": "Visually distinguishable display",
+   "page": 31,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.2.2",
+   "title": "Programmatically determinable send and receive direction",
+   "page": 31,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.2.3",
+   "title": "Speaker identification",
+   "page": 31,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.2.4",
+   "title": "Visual indicator of Audio with RTT",
+   "page": 31,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.3",
+   "title": "Interoperability",
+   "page": 31,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.2.4",
+   "title": "RTT responsiveness",
+   "page": 32,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.3",
+   "title": "Caller ID",
+   "page": 32,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.4",
+   "title": "Alternatives to voice-based services",
+   "page": 32,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5",
+   "title": "Video communication",
+   "page": 33,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.1",
+   "title": "General (informative)",
+   "page": 33,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.2",
+   "title": "Resolution",
+   "page": 33,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.3",
+   "title": "Frame rate",
+   "page": 33,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.4",
+   "title": "Synchronization between audio and video",
+   "page": 33,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.5",
+   "title": "Visual indicator of audio with video",
+   "page": 33,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.5.6",
+   "title": "Speaker identification with video (sign language) communication",
+   "page": 34,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "6.6",
+   "title": "Alternatives to video-based services",
+   "page": 34,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "voice",
+   "condition_text": "the ICT offers two-way voice communication"
+  },
+  {
+   "id": "7",
+   "title": "ICT with video capabilities",
+   "page": 35,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1",
+   "title": "Caption processing technology",
+   "page": 35,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1.1",
+   "title": "Captioning playback",
+   "page": 35,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1.2",
+   "title": "Captioning synchronization",
+   "page": 35,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1.3",
+   "title": "Preservation of captioning",
+   "page": 35,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1.4",
+   "title": "Captions characteristics",
+   "page": 35,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.1.5",
+   "title": "Spoken subtitles",
+   "page": 35,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.2",
+   "title": "Audio description technology",
+   "page": 36,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.2.1",
+   "title": "Audio description playback",
+   "page": 36,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.2.2",
+   "title": "Audio description synchronization",
+   "page": 36,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.2.3",
+   "title": "Preservation of audio description",
+   "page": 36,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "7.3",
+   "title": "User controls for captions and audio description",
+   "page": 36,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "video",
+   "condition_text": "the ICT displays or plays video with sound"
+  },
+  {
+   "id": "8",
+   "title": "Hardware",
+   "page": 37,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.1",
+   "title": "General",
+   "page": 37,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.1.1",
+   "title": "Generic requirements",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.1.2",
+   "title": "Standard connections",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.1.3",
+   "title": "Colour",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2",
+   "title": "Hardware products with speech output",
+   "page": 37,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.1",
+   "title": "Speech volume gain",
+   "page": 37,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.1.1",
+   "title": "Speech volume range",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.1.2",
+   "title": "Incremental volume control",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.2",
+   "title": "Magnetic coupling",
+   "page": 37,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.2.1",
+   "title": "Fixed-line devices",
+   "page": 37,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.2.2.2",
+   "title": "Wireless communication devices",
+   "page": 38,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3",
+   "title": "Stationary ICT",
+   "page": 38,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.0",
+   "title": "General",
+   "page": 38,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.1",
+   "title": "Forward or side reach",
+   "page": 38,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2",
+   "title": "Forward reach",
+   "page": 38,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.1",
+   "title": "Unobstructed high forward reach",
+   "page": 38,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.2",
+   "title": "Unobstructed low forward reach",
+   "page": 38,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.3",
+   "title": "Obstructed forward reach",
+   "page": 39,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.3.1",
+   "title": "Clear space",
+   "page": 39,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.3.2",
+   "title": "Obstructed (< 510 mm) forward reach",
+   "page": 39,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.3.3",
+   "title": "Obstructed (< 635 mm) forward reach",
+   "page": 39,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.4",
+   "title": "Knee and toe clearance width",
+   "page": 39,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.5",
+   "title": "Toe clearance",
+   "page": 40,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.2.6",
+   "title": "Knee clearance",
+   "page": 40,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3",
+   "title": "Side reach",
+   "page": 41,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3.1",
+   "title": "Unobstructed high side reach",
+   "page": 41,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3.2",
+   "title": "Unobstructed low side reach",
+   "page": 41,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3.3",
+   "title": "Obstructed side reach",
+   "page": 41,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3.3.1",
+   "title": "Obstructed (≤ 255 mm) side reach",
+   "page": 41,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.3.3.2",
+   "title": "Obstructed (≤ 610 mm) side reach",
+   "page": 41,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4",
+   "title": "Clear floor or ground space",
+   "page": 42,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.1",
+   "title": "Change in level",
+   "page": 42,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.2",
+   "title": "Clear floor or ground space",
+   "page": 42,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.3",
+   "title": "Approach",
+   "page": 42,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.3.1",
+   "title": "General",
+   "page": 42,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.3.2",
+   "title": "Forward approach",
+   "page": 43,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.4.3.3",
+   "title": "Parallel approach",
+   "page": 43,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.5",
+   "title": "Visibility",
+   "page": 43,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.3.6",
+   "title": "Installation instructions",
+   "page": 43,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4",
+   "title": "Mechanically operable parts",
+   "page": 44,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4.1",
+   "title": "Numeric keys",
+   "page": 44,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4.2",
+   "title": "Operation of mechanical parts",
+   "page": 44,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4.2.1",
+   "title": "Means of operation of mechanical parts",
+   "page": 44,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4.2.2",
+   "title": "Force of operation of mechanical parts",
+   "page": 44,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.4.3",
+   "title": "Keys, tickets and fare cards",
+   "page": 44,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "8.5",
+   "title": "Tactile indication of speech mode",
+   "page": 44,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9",
+   "title": "Web",
+   "page": 45,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.0",
+   "title": "General (informative)",
+   "page": 45,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1",
+   "title": "Perceivable",
+   "page": 45,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1.1",
+   "title": "Text alternatives",
+   "page": 45,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1.1.1",
+   "title": "Non-text content",
+   "page": 45,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.1.1"
+  },
+  {
+   "id": "9.1.2",
+   "title": "Time-based media",
+   "page": 45,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1.2.1",
+   "title": "Audio-only and video-only (pre-recorded)",
+   "page": 45,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.2.1"
+  },
+  {
+   "id": "9.1.2.2",
+   "title": "Captions (pre-recorded)",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.2.2"
+  },
+  {
+   "id": "9.1.2.3",
+   "title": "Audio description or media alternative (pre-recorded)",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.2.3"
+  },
+  {
+   "id": "9.1.2.4",
+   "title": "Captions (live)",
+   "page": 46,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.2.4"
+  },
+  {
+   "id": "9.1.2.5",
+   "title": "Audio description (pre-recorded)",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.2.5"
+  },
+  {
+   "id": "9.1.3",
+   "title": "Adaptable",
+   "page": 46,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1.3.1",
+   "title": "Info and relationships",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.3.1"
+  },
+  {
+   "id": "9.1.3.2",
+   "title": "Meaningful sequence",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.3.2"
+  },
+  {
+   "id": "9.1.3.3",
+   "title": "Sensory characteristics",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.3.3"
+  },
+  {
+   "id": "9.1.3.4",
+   "title": "Orientation",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.3.4"
+  },
+  {
+   "id": "9.1.3.5",
+   "title": "Identify input purpose",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.3.5"
+  },
+  {
+   "id": "9.1.4",
+   "title": "Distinguishable",
+   "page": 46,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.1.4.1",
+   "title": "Use of colour",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.1"
+  },
+  {
+   "id": "9.1.4.2",
+   "title": "Audio control",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.2"
+  },
+  {
+   "id": "9.1.4.3",
+   "title": "Contrast (minimum)",
+   "page": 46,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.3"
+  },
+  {
+   "id": "9.1.4.4",
+   "title": "Resize text",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.4"
+  },
+  {
+   "id": "9.1.4.5",
+   "title": "Images of text",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.5"
+  },
+  {
+   "id": "9.1.4.6",
+   "title": "Void",
+   "page": 47,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.6"
+  },
+  {
+   "id": "9.1.4.7",
+   "title": "Void",
+   "page": 47,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.7"
+  },
+  {
+   "id": "9.1.4.8",
+   "title": "Void",
+   "page": 47,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.8"
+  },
+  {
+   "id": "9.1.4.9",
+   "title": "Void",
+   "page": 47,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.9"
+  },
+  {
+   "id": "9.1.4.10",
+   "title": "Reflow",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.10"
+  },
+  {
+   "id": "9.1.4.11",
+   "title": "Non-text contrast",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.11"
+  },
+  {
+   "id": "9.1.4.12",
+   "title": "Text spacing",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.12"
+  },
+  {
+   "id": "9.1.4.13",
+   "title": "Content on hover or focus",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "1.4.13"
+  },
+  {
+   "id": "9.2",
+   "title": "Operable",
+   "page": 47,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.1",
+   "title": "Keyboard accessible",
+   "page": 47,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.1.1",
+   "title": "Keyboard",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.1.1"
+  },
+  {
+   "id": "9.2.1.2",
+   "title": "No keyboard trap",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.1.2"
+  },
+  {
+   "id": "9.2.1.3",
+   "title": "Void",
+   "page": 47,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.1.3"
+  },
+  {
+   "id": "9.2.1.4",
+   "title": "Character key shortcuts",
+   "page": 47,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.1.4"
+  },
+  {
+   "id": "9.2.2",
+   "title": "Enough time",
+   "page": 48,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.2.1",
+   "title": "Timing adjustable",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.2.1"
+  },
+  {
+   "id": "9.2.2.2",
+   "title": "Pause, stop, hide",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.2.2"
+  },
+  {
+   "id": "9.2.3",
+   "title": "Seizures and physical reactions",
+   "page": 48,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.3.1",
+   "title": "Three flashes or below threshold",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.3.1"
+  },
+  {
+   "id": "9.2.4",
+   "title": "Navigable",
+   "page": 48,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.4.1",
+   "title": "Bypass blocks",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.1"
+  },
+  {
+   "id": "9.2.4.2",
+   "title": "Page titled",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.2"
+  },
+  {
+   "id": "9.2.4.3",
+   "title": "Focus Order",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.3"
+  },
+  {
+   "id": "9.2.4.4",
+   "title": "Link purpose (in context)",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.4"
+  },
+  {
+   "id": "9.2.4.5",
+   "title": "Multiple ways",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.5"
+  },
+  {
+   "id": "9.2.4.6",
+   "title": "Headings and labels",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.6"
+  },
+  {
+   "id": "9.2.4.7",
+   "title": "Focus visible",
+   "page": 48,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.4.7"
+  },
+  {
+   "id": "9.2.5",
+   "title": "Input modalities",
+   "page": 49,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.2.5.1",
+   "title": "Pointer gestures",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.5.1"
+  },
+  {
+   "id": "9.2.5.2",
+   "title": "Pointer cancellation",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.5.2"
+  },
+  {
+   "id": "9.2.5.3",
+   "title": "Label in name",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.5.3"
+  },
+  {
+   "id": "9.2.5.4",
+   "title": "Motion actuation",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "2.5.4"
+  },
+  {
+   "id": "9.3",
+   "title": "Understandable",
+   "page": 49,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.3.1",
+   "title": "Readable",
+   "page": 49,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.3.1.1",
+   "title": "Language of page",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.1.1"
+  },
+  {
+   "id": "9.3.1.2",
+   "title": "Language of parts",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.1.2"
+  },
+  {
+   "id": "9.3.2",
+   "title": "Predictable",
+   "page": 49,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.3.2.1",
+   "title": "On focus",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.2.1"
+  },
+  {
+   "id": "9.3.2.2",
+   "title": "On input",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.2.2"
+  },
+  {
+   "id": "9.3.2.3",
+   "title": "Consistent navigation",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.2.3"
+  },
+  {
+   "id": "9.3.2.4",
+   "title": "Consistent identification",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.2.4"
+  },
+  {
+   "id": "9.3.3",
+   "title": "Input assistance",
+   "page": 49,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.3.3.1",
+   "title": "Error identification",
+   "page": 49,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.3.1"
+  },
+  {
+   "id": "9.3.3.2",
+   "title": "Labels or instructions",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.3.2"
+  },
+  {
+   "id": "9.3.3.3",
+   "title": "Error suggestion",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.3.3"
+  },
+  {
+   "id": "9.3.3.4",
+   "title": "Error prevention (legal, financial, data)",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "3.3.4"
+  },
+  {
+   "id": "9.4",
+   "title": "Robust",
+   "page": 50,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.4.1",
+   "title": "Compatible",
+   "page": 50,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.4.1.1",
+   "title": "Parsing",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "4.1.1"
+  },
+  {
+   "id": "9.4.1.2",
+   "title": "Name, role, value",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "4.1.2"
+  },
+  {
+   "id": "9.4.1.3",
+   "title": "Status messages",
+   "page": 50,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false,
+   "wcag": "4.1.3"
+  },
+  {
+   "id": "9.5",
+   "title": "WCAG 2.1 AAA Success Criteria",
+   "page": 50,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "9.6",
+   "title": "WCAG conformance requirements",
+   "page": 51,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": false
+  },
+  {
+   "id": "10",
+   "title": "Non-web documents",
+   "page": 52,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.0",
+   "title": "General (informative)",
+   "page": 52,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1",
+   "title": "Perceivable",
+   "page": 52,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.1",
+   "title": "Text alternatives",
+   "page": 52,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.1.1",
+   "title": "Non-text content",
+   "page": 52,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.1.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2",
+   "title": "Time-based media",
+   "page": 53,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2.1",
+   "title": "Audio-only and video-only (pre-recorded)",
+   "page": 53,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.2.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2.2",
+   "title": "Captions (pre-recorded)",
+   "page": 53,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.2.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2.3",
+   "title": "Audio description or media alternative (pre-recorded)",
+   "page": 53,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.2.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2.4",
+   "title": "Captions (live)",
+   "page": 53,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.2.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.2.5",
+   "title": "Audio description (pre-recorded)",
+   "page": 53,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.2.5",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3",
+   "title": "Adaptable",
+   "page": 54,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3.1",
+   "title": "Info and relationships",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.3.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3.2",
+   "title": "Meaningful sequence",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.3.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3.3",
+   "title": "Sensory characteristics",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.3.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3.4",
+   "title": "Orientation",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.3.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.3.5",
+   "title": "Identify input purpose",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.3.5",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4",
+   "title": "Distinguishable",
+   "page": 54,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.1",
+   "title": "Use of colour",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.2",
+   "title": "Audio control",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.3",
+   "title": "Contrast (minimum)",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.4",
+   "title": "Resize text",
+   "page": 54,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.5",
+   "title": "Images of text",
+   "page": 55,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.5",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.6",
+   "title": "Void",
+   "page": 55,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.6",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.7",
+   "title": "Void",
+   "page": 55,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.7",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.8",
+   "title": "Void",
+   "page": 55,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.8",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.9",
+   "title": "Void",
+   "page": 55,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.9",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.10",
+   "title": "Reflow",
+   "page": 55,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.10",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.11",
+   "title": "Non-text contrast",
+   "page": 55,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.11",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.12",
+   "title": "Text spacing",
+   "page": 56,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.12",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.1.4.13",
+   "title": "Content on hover or focus",
+   "page": 56,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "1.4.13",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2",
+   "title": "Operable",
+   "page": 56,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.1",
+   "title": "Keyboard accessible",
+   "page": 56,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.1.1",
+   "title": "Keyboard",
+   "page": 56,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.1.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.1.2",
+   "title": "No keyboard trap",
+   "page": 56,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.1.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.1.3",
+   "title": "Void",
+   "page": 57,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.1.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.1.4",
+   "title": "Character key shortcuts",
+   "page": 57,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.1.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.2",
+   "title": "Enough time",
+   "page": 57,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.2.1",
+   "title": "Timing adjustable",
+   "page": 57,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.2.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.2.2",
+   "title": "Pause, stop, hide",
+   "page": 57,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.2.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.3",
+   "title": "Seizures and physical reactions",
+   "page": 58,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.3.1",
+   "title": "Three flashes or below threshold",
+   "page": 58,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.3.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4",
+   "title": "Navigable",
+   "page": 58,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.1",
+   "title": "Void",
+   "page": 58,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.4.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.2",
+   "title": "Document titled",
+   "page": 58,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.4.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.3",
+   "title": "Focus Order",
+   "page": 58,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.4.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.4",
+   "title": "Link purpose (in context)",
+   "page": 58,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.4.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.5",
+   "title": "Void",
+   "page": 58,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.4.5",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.6",
+   "title": "Headings and labels",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.4.6",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.4.7",
+   "title": "Focus visible",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.4.7",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.5",
+   "title": "Input modalities",
+   "page": 59,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.5.1",
+   "title": "Pointer gestures",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.5.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.5.2",
+   "title": "Pointer cancellation",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.5.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.5.3",
+   "title": "Label in name",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.5.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.2.5.4",
+   "title": "Motion actuation",
+   "page": 59,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "2.5.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3",
+   "title": "Understandable",
+   "page": 60,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.1",
+   "title": "Readable",
+   "page": 60,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.1.1",
+   "title": "Language of document",
+   "page": 60,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.1.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.1.2",
+   "title": "Language of parts",
+   "page": 60,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.1.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.2",
+   "title": "Predictable",
+   "page": 60,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.2.1",
+   "title": "On focus",
+   "page": 60,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.2.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.2.2",
+   "title": "On input",
+   "page": 60,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.2.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.2.3",
+   "title": "Void",
+   "page": 60,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.2.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.2.4",
+   "title": "Void",
+   "page": 61,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.2.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.3",
+   "title": "Input assistance",
+   "page": 61,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.3.1",
+   "title": "Error identification",
+   "page": 61,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.3.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.3.2",
+   "title": "Labels or instructions",
+   "page": 61,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.3.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.3.3",
+   "title": "Error suggestion",
+   "page": 61,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.3.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.3.3.4",
+   "title": "Error prevention (legal, financial, data)",
+   "page": 61,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "3.3.4",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.4",
+   "title": "Robust",
+   "page": 62,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.4.1",
+   "title": "Compatible",
+   "page": 62,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.4.1.1",
+   "title": "Parsing",
+   "page": 62,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "4.1.1",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.4.1.2",
+   "title": "Name, role, value",
+   "page": 62,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "4.1.2",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.4.1.3",
+   "title": "Status messages",
+   "page": 62,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "wcag": "4.1.3",
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.5",
+   "title": "Caption positioning",
+   "page": 62,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "10.6",
+   "title": "Audio description timing",
+   "page": 63,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documents",
+   "condition_text": "non-web documents are offered (downloads, generated PDFs, e-mails)"
+  },
+  {
+   "id": "11",
+   "title": "Software",
+   "page": 64,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.0",
+   "title": "General (informative)",
+   "page": 64,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1",
+   "title": "Perceivable",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.1",
+   "title": "Text alternatives",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.1.1",
+   "title": "Non-text content",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.1.1"
+  },
+  {
+   "id": "11.1.1.1.1",
+   "title": "Non-text content (open functionality)",
+   "page": 65,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.1.1"
+  },
+  {
+   "id": "11.1.1.1.2",
+   "title": "Non-text content (closed functionality)",
+   "page": 65,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.1.1"
+  },
+  {
+   "id": "11.1.2",
+   "title": "Time-based media",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.2.1",
+   "title": "Audio-only and video-only (pre-recorded)",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.2.1"
+  },
+  {
+   "id": "11.1.2.1.1",
+   "title": "Audio-only and video-only (pre-recorded - open functionality)",
+   "page": 65,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.1"
+  },
+  {
+   "id": "11.1.2.1.2",
+   "title": "Audio-only and video-only (pre-recorded - closed functionality)",
+   "page": 65,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.1"
+  },
+  {
+   "id": "11.1.2.1.2.1",
+   "title": "Pre-recorded audio-only (closed functionality)",
+   "page": 65,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.2.1.2.2",
+   "title": "Pre-recorded video-only (closed functionality)",
+   "page": 65,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.2.2",
+   "title": "Captions (pre-recorded)",
+   "page": 66,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.2"
+  },
+  {
+   "id": "11.1.2.3",
+   "title": "Audio description or media alternative (pre-recorded)",
+   "page": 66,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.2.3"
+  },
+  {
+   "id": "11.1.2.3.1",
+   "title": "Audio description or media alternative (pre-recorded - open functionality)",
+   "page": 66,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.3"
+  },
+  {
+   "id": "11.1.2.3.2",
+   "title": "Audio description or media alternative (pre-recorded - closed functionality)",
+   "page": 66,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.3"
+  },
+  {
+   "id": "11.1.2.4",
+   "title": "Captions (live)",
+   "page": 66,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.2.4"
+  },
+  {
+   "id": "11.1.2.5",
+   "title": "Audio description (pre-recorded)",
+   "page": 66,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.2.5"
+  },
+  {
+   "id": "11.1.3",
+   "title": "Adaptable",
+   "page": 67,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.3.1",
+   "title": "Info and relationships",
+   "page": 67,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.3.1"
+  },
+  {
+   "id": "11.1.3.1.1",
+   "title": "Info and relationships (open functionality)",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.1"
+  },
+  {
+   "id": "11.1.3.1.2",
+   "title": "Info and relationships (closed functionality)",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.3.1"
+  },
+  {
+   "id": "11.1.3.2",
+   "title": "Meaningful sequence",
+   "page": 67,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.3.2"
+  },
+  {
+   "id": "11.1.3.2.1",
+   "title": "Meaningful sequence (open functionality)",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.2"
+  },
+  {
+   "id": "11.1.3.2.2",
+   "title": "Meaningful sequence (closed functionality)",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.3.2"
+  },
+  {
+   "id": "11.1.3.3",
+   "title": "Sensory characteristics",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.3"
+  },
+  {
+   "id": "11.1.3.4",
+   "title": "Orientation",
+   "page": 67,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.4"
+  },
+  {
+   "id": "11.1.3.5",
+   "title": "Identify input purpose",
+   "page": 68,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.3.5"
+  },
+  {
+   "id": "11.1.3.5.1",
+   "title": "Identify input purpose (open functionality)",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.5"
+  },
+  {
+   "id": "11.1.3.5.2",
+   "title": "Identify input purpose (closed functionality)",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.3.5"
+  },
+  {
+   "id": "11.1.4",
+   "title": "Distinguishable",
+   "page": 68,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.1.4.1",
+   "title": "Use of colour",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.1"
+  },
+  {
+   "id": "11.1.4.2",
+   "title": "Audio control",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.2"
+  },
+  {
+   "id": "11.1.4.3",
+   "title": "Contrast (minimum)",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.3"
+  },
+  {
+   "id": "11.1.4.4",
+   "title": "Resize text",
+   "page": 68,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.4"
+  },
+  {
+   "id": "11.1.4.4.1",
+   "title": "Resize text (open functionality)",
+   "page": 68,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.4"
+  },
+  {
+   "id": "11.1.4.4.2",
+   "title": "Resize text (closed functionality)",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.4"
+  },
+  {
+   "id": "11.1.4.5",
+   "title": "Images of text",
+   "page": 69,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.5"
+  },
+  {
+   "id": "11.1.4.5.1",
+   "title": "Images of text (open functionality)",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.5"
+  },
+  {
+   "id": "11.1.4.5.2",
+   "title": "Images of text (closed functionality)",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.5"
+  },
+  {
+   "id": "11.1.4.6",
+   "title": "Void",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.6"
+  },
+  {
+   "id": "11.1.4.7",
+   "title": "Void",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.7"
+  },
+  {
+   "id": "11.1.4.8",
+   "title": "Void",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.8"
+  },
+  {
+   "id": "11.1.4.9",
+   "title": "Void",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "1.4.9"
+  },
+  {
+   "id": "11.1.4.10",
+   "title": "Reflow",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.10"
+  },
+  {
+   "id": "11.1.4.11",
+   "title": "Non-text contrast",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.11"
+  },
+  {
+   "id": "11.1.4.12",
+   "title": "Text spacing",
+   "page": 69,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.12"
+  },
+  {
+   "id": "11.1.4.13",
+   "title": "Content on hover or focus",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "1.4.13"
+  },
+  {
+   "id": "11.2",
+   "title": "Operable",
+   "page": 70,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.1",
+   "title": "Keyboard accessible",
+   "page": 70,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.1.1",
+   "title": "Keyboard",
+   "page": 70,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.1.1"
+  },
+  {
+   "id": "11.2.1.1.1",
+   "title": "Keyboard (open functionality)",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.1.1"
+  },
+  {
+   "id": "11.2.1.1.2",
+   "title": "Keyboard (closed functionality)",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.1.1"
+  },
+  {
+   "id": "11.2.1.2",
+   "title": "No keyboard trap",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.1.2"
+  },
+  {
+   "id": "11.2.1.3",
+   "title": "Void",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.1.3"
+  },
+  {
+   "id": "11.2.1.4",
+   "title": "Character key shortcuts",
+   "page": 70,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.1.4"
+  },
+  {
+   "id": "11.2.1.4.1",
+   "title": "Character key shortcuts (open functionality)",
+   "page": 70,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.1.4"
+  },
+  {
+   "id": "11.2.1.4.2",
+   "title": "Character key shortcuts (closed functionality)",
+   "page": 71,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.1.4"
+  },
+  {
+   "id": "11.2.2",
+   "title": "Enough time",
+   "page": 71,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.2.1",
+   "title": "Timing adjustable",
+   "page": 71,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.2.1"
+  },
+  {
+   "id": "11.2.2.2",
+   "title": "Pause, stop, hide",
+   "page": 72,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.2.2"
+  },
+  {
+   "id": "11.2.3",
+   "title": "Seizures and physical reactions",
+   "page": 72,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.3.1",
+   "title": "Three flashes or below threshold",
+   "page": 72,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.3.1"
+  },
+  {
+   "id": "11.2.4",
+   "title": "Navigable",
+   "page": 72,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.4.1",
+   "title": "Void",
+   "page": 72,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.4.1"
+  },
+  {
+   "id": "11.2.4.2",
+   "title": "Void",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.4.2"
+  },
+  {
+   "id": "11.2.4.3",
+   "title": "Focus order",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.4.3"
+  },
+  {
+   "id": "11.2.4.4",
+   "title": "Link purpose (in context)",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.4.4"
+  },
+  {
+   "id": "11.2.4.5",
+   "title": "Void",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.4.5"
+  },
+  {
+   "id": "11.2.4.6",
+   "title": "Headings and labels",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.4.6"
+  },
+  {
+   "id": "11.2.4.7",
+   "title": "Focus visible",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.4.7"
+  },
+  {
+   "id": "11.2.5",
+   "title": "Input modalities",
+   "page": 73,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.2.5.1",
+   "title": "Pointer gestures",
+   "page": 73,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.5.1"
+  },
+  {
+   "id": "11.2.5.2",
+   "title": "Pointer cancellation",
+   "page": 74,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.5.2"
+  },
+  {
+   "id": "11.2.5.3",
+   "title": "Label in name",
+   "page": 74,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.5.3"
+  },
+  {
+   "id": "11.2.5.3.1",
+   "title": "Label in name (open functionality)",
+   "page": 74,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.5.3"
+  },
+  {
+   "id": "11.2.5.3.2",
+   "title": "Label in name (closed functionality)",
+   "page": 74,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "2.5.3"
+  },
+  {
+   "id": "11.2.5.4",
+   "title": "Motion actuation",
+   "page": 74,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "2.5.4"
+  },
+  {
+   "id": "11.3",
+   "title": "Understandable",
+   "page": 74,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.3.1",
+   "title": "Readable",
+   "page": 74,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.3.1.1",
+   "title": "Language of software",
+   "page": 74,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.1.1"
+  },
+  {
+   "id": "11.3.1.1.1",
+   "title": "Language of software (open functionality)",
+   "page": 74,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.1.1"
+  },
+  {
+   "id": "11.3.1.1.2",
+   "title": "Language of software (closed functionality)",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.1.1"
+  },
+  {
+   "id": "11.3.1.2",
+   "title": "Void",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.1.2"
+  },
+  {
+   "id": "11.3.2",
+   "title": "Predictable",
+   "page": 75,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.3.2.1",
+   "title": "On focus",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.2.1"
+  },
+  {
+   "id": "11.3.2.2",
+   "title": "On input",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.2.2"
+  },
+  {
+   "id": "11.3.2.3",
+   "title": "Void",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.2.3"
+  },
+  {
+   "id": "11.3.2.4",
+   "title": "Void",
+   "page": 75,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.2.4"
+  },
+  {
+   "id": "11.3.3",
+   "title": "Input assistance",
+   "page": 76,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.3.3.1",
+   "title": "Error identification",
+   "page": 76,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "3.3.1"
+  },
+  {
+   "id": "11.3.3.1.1",
+   "title": "Error identification (open functionality)",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.3.1"
+  },
+  {
+   "id": "11.3.3.1.2",
+   "title": "Error Identification (closed functionality)",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.3.1"
+  },
+  {
+   "id": "11.3.3.2",
+   "title": "Labels or instructions",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.3.2"
+  },
+  {
+   "id": "11.3.3.3",
+   "title": "Error suggestion",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.3.3"
+  },
+  {
+   "id": "11.3.3.4",
+   "title": "Error prevention (legal, financial, data)",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "3.3.4"
+  },
+  {
+   "id": "11.4",
+   "title": "Robust",
+   "page": 76,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.4.1",
+   "title": "Compatible",
+   "page": 76,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.4.1.1",
+   "title": "Parsing",
+   "page": 76,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.1"
+  },
+  {
+   "id": "11.4.1.1.1",
+   "title": "Parsing (open functionality)",
+   "page": 76,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "4.1.1"
+  },
+  {
+   "id": "11.4.1.1.2",
+   "title": "Parsing (closed functionality)",
+   "page": 77,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.1"
+  },
+  {
+   "id": "11.4.1.2",
+   "title": "Name, role, value",
+   "page": 77,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.2"
+  },
+  {
+   "id": "11.4.1.2.1",
+   "title": "Name, role, value (open functionality)",
+   "page": 77,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "4.1.2"
+  },
+  {
+   "id": "11.4.1.2.2",
+   "title": "Name, role, value (closed functionality)",
+   "page": 78,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.2"
+  },
+  {
+   "id": "11.4.1.3",
+   "title": "Status messages",
+   "page": 78,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.3"
+  },
+  {
+   "id": "11.4.1.3.1",
+   "title": "Status messages (open functionality)",
+   "page": 78,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "4.1.3"
+  },
+  {
+   "id": "11.4.1.3.2",
+   "title": "Status messages (closed functionality)",
+   "page": 78,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "4.1.3"
+  },
+  {
+   "id": "11.5",
+   "title": "Interoperability with assistive technology",
+   "page": 78,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.5.1",
+   "title": "Closed functionality",
+   "page": 78,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.5.2",
+   "title": "Accessibility services",
+   "page": 78,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.5.2.1",
+   "title": "Platform accessibility service support for software that provides a user interface",
+   "page": 78,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "5.2.1"
+  },
+  {
+   "id": "11.5.2.2",
+   "title": "Platform accessibility service support for assistive technologies",
+   "page": 79,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "5.2.2"
+  },
+  {
+   "id": "11.5.2.3",
+   "title": "Use of accessibility services",
+   "page": 79,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.3"
+  },
+  {
+   "id": "11.5.2.4",
+   "title": "Assistive technology",
+   "page": 79,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "wcag": "5.2.4"
+  },
+  {
+   "id": "11.5.2.5",
+   "title": "Object information",
+   "page": 79,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.5"
+  },
+  {
+   "id": "11.5.2.6",
+   "title": "Row, column, and headers",
+   "page": 79,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.6"
+  },
+  {
+   "id": "11.5.2.7",
+   "title": "Values",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.7"
+  },
+  {
+   "id": "11.5.2.8",
+   "title": "Label relationships",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.8"
+  },
+  {
+   "id": "11.5.2.9",
+   "title": "Parent-child relationships",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.9"
+  },
+  {
+   "id": "11.5.2.10",
+   "title": "Text",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.10"
+  },
+  {
+   "id": "11.5.2.11",
+   "title": "List of available actions",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.11"
+  },
+  {
+   "id": "11.5.2.12",
+   "title": "Execution of available actions",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.12"
+  },
+  {
+   "id": "11.5.2.13",
+   "title": "Tracking of focus and selection attributes",
+   "page": 80,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.13"
+  },
+  {
+   "id": "11.5.2.14",
+   "title": "Modification of focus and selection attributes",
+   "page": 81,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.14"
+  },
+  {
+   "id": "11.5.2.15",
+   "title": "Change notification",
+   "page": 81,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.15"
+  },
+  {
+   "id": "11.5.2.16",
+   "title": "Modifications of states and properties",
+   "page": 81,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.16"
+  },
+  {
+   "id": "11.5.2.17",
+   "title": "Modifications of values and text",
+   "page": 81,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true,
+   "wcag": "5.2.17"
+  },
+  {
+   "id": "11.6",
+   "title": "Documented accessibility usage",
+   "page": 81,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.6.1",
+   "title": "User control of accessibility features",
+   "page": 81,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "11.6.2",
+   "title": "No disruption of accessibility features",
+   "page": 82,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": true
+  },
+  {
+   "id": "11.7",
+   "title": "User preferences",
+   "page": 82,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true
+  },
+  {
+   "id": "11.8",
+   "title": "Authoring tools",
+   "page": 82,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.0",
+   "title": "General (informative)",
+   "page": 82,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.1",
+   "title": "Content technology",
+   "page": 82,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.2",
+   "title": "Accessible content creation",
+   "page": 82,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.3",
+   "title": "Preservation of accessibility information in transformations",
+   "page": 82,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.4",
+   "title": "Repair assistance",
+   "page": 83,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "11.8.5",
+   "title": "Templates",
+   "page": 83,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "authoring",
+   "condition_text": "the ICT is an authoring tool (users create web content or documents)"
+  },
+  {
+   "id": "12",
+   "title": "Documentation and support services",
+   "page": 84,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "12.1",
+   "title": "Product documentation",
+   "page": 84,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "documentation",
+   "condition_text": "product documentation is provided"
+  },
+  {
+   "id": "12.1.1",
+   "title": "Accessibility and compatibility features",
+   "page": 84,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "documentation",
+   "condition_text": "product documentation is provided"
+  },
+  {
+   "id": "12.1.2",
+   "title": "Accessible documentation",
+   "page": 84,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "documentation",
+   "condition_text": "product documentation is provided"
+  },
+  {
+   "id": "12.2",
+   "title": "Support services",
+   "page": 84,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "support",
+   "condition_text": "support services are provided"
+  },
+  {
+   "id": "12.2.1",
+   "title": "General (informative)",
+   "page": 84,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false,
+   "condition": "support",
+   "condition_text": "support services are provided"
+  },
+  {
+   "id": "12.2.2",
+   "title": "Information on accessibility and compatibility features",
+   "page": 84,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "support",
+   "condition_text": "support services are provided"
+  },
+  {
+   "id": "12.2.3",
+   "title": "Effective communication",
+   "page": 85,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "support",
+   "condition_text": "support services are provided"
+  },
+  {
+   "id": "12.2.4",
+   "title": "Accessible documentation",
+   "page": 85,
+   "leaf": true,
+   "wad_web": true,
+   "wad_mobile": true,
+   "condition": "support",
+   "condition_text": "support services are provided"
+  },
+  {
+   "id": "13",
+   "title": "ICT providing relay or emergency service access",
+   "page": 86,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1",
+   "title": "Relay services requirements",
+   "page": 86,
+   "leaf": false,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.1",
+   "title": "General (informative)",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.2",
+   "title": "Text relay services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.3",
+   "title": "Sign relay services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.4",
+   "title": "Lip-reading relay services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.5",
+   "title": "Captioned telephony services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.1.6",
+   "title": "Speech to speech relay services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.2",
+   "title": "Access to relay services",
+   "page": 86,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  },
+  {
+   "id": "13.3",
+   "title": "Access to emergency services",
+   "page": 87,
+   "leaf": true,
+   "wad_web": false,
+   "wad_mobile": false
+  }
+ ]
+}

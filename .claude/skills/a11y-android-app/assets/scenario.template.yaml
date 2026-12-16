@@ -1,0 +1,35 @@
+# TalkBack scenario for android_drive.py run (a11y-android-app). Written by the planner (agents.talkback_planner)
+# into talkback/scenario.yaml; the re-test file (talkback/retest.yaml) uses the same format with `round: retest` and a
+# `reason` per scenario. Catalogue: references/scenarios.md. Run from the audit folder:
+#   python <skill>/scripts/android_drive.py run talkback/scenario.yaml [--only S01-start,S02-…]
+app: sk.example            # package (default: mobile.app of the brief)
+round: first               # first | retest  (one re-test per audit; talkback/state.json records it)
+devices: [phone, tablet]   # default for every scenario: phone | tablet (from AUDIT.md) or AVD names
+scenarios:
+  - id: S01-start-language
+    why: catalogue 1 — mandatory
+    start: restart         # restart | launch | none (continue where the previous scenario left the app)
+    steps:                 # gestures without coordinates work on every device
+      - {do: next, repeat: 25, record: every item of the start screen in order, with role, state and locale}
+  - id: S02-language-dialog-tablet
+    why: catalogue 6 — dialogs; intake finding [1.1]
+    devices: [tablet]      # `touch X Y` uses screen pixels of one device (from its Phase A tree):
+                           # one scenario per device whenever a step touches a point
+    start: restart
+    steps:
+      - {do: touch 1785 89, record: the language switcher's name and state, expect: "Change language, selected: …, Button", shot: language}
+      - {do: activate, record: what opens and where the focus lands}
+      - {do: next, repeat: 10, record: items in the dialog and whether the focus leaves it}
+      - {do: key BACK, record: where the focus returns after closing}
+    follow_up: "if the focus stays behind the dialog: touch the dialog's title, then next × 5"
+  # - id: S02-language-dialog-phone   # the same steps with the phone's coordinates (its own Phase A tree)
+  # - id: R01-…             # in retest.yaml
+  #   reason: "first run: focus after closing not recorded (reports/talkback/S02-language-dialog-tablet-tablet.txt:14)"
+#
+# Step keys: do (next | prev | activate | touch X Y | swipe DIR | key BACK|HOME | launch | restart | wait S),
+# repeat N (stops early after two silent steps, or on stop_on), stop_on: "<regex of speech>",
+# require: "<regex of speech>" (a guard: when the speech of the step's last move does not match, the block stops before
+# its later steps — put it on every step right before an `activate`, and on every activate that opens something later
+# steps depend on; a run without guards drifted and its unconditional activates sent a chat message), quiet: seconds of
+# silence that end a step (default 0.9), record: what the driver must report, expect: what a pass sounds like,
+# shot: name of a screenshot after the step (shots/talkback/<id>-<device>-<name>.png).

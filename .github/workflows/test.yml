@@ -17,3 +17,15 @@ jobs:
           node-version: lts/*
       - run: npm ci
       - run: npm test
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m compileall -q .claude/skills
+      - run: python .claude/skills/a11y-android-app/tests/test_android_check.py
+      - run: python .claude/skills/a11y-review/scripts/finding_ids.py selftest
+      - if: runner.os == 'Windows'
+        run: |
+          python .claude/skills/a11y-nvda/scripts/test_nvda_log.py
+          python .claude/skills/a11y-nvda/scripts/test_nvda_drive_plan.py
+          python .claude/skills/a11y-nvda/scripts/nvda_drive.py plan demo/nvda-scenario.json

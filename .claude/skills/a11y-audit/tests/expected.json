@@ -1,0 +1,587 @@
+{
+ "_doc": "Per fixture: expect = candidates that must be found (check + substring of the selector or detail), forbid = must NOT be found. Sources: patterns.json, interact.json candidates, and kbd.json stops (check names kbd-no-visible-focus / kbd-visible-on-wrapper). Each line cites the issue it reproduces. files_must_not_contain / files_must_contain = strings checked over every text file written for the state (secrets never reach reports/, 2026-10-24).",
+ "lists": {
+  "expect": [
+   [
+    "nav-not-list",
+    "#bad-nav",
+    "navigation without a list"
+   ],
+   [
+    "list-wraps-list",
+    "#wrap-list",
+    "regression"
+   ],
+   [
+    "numbered-not-list",
+    "#steps-bad",
+    "regression"
+   ],
+   [
+    "numbered-not-list",
+    "#steps-krok",
+    "Krok 1..3"
+   ],
+   [
+    "link-group-not-list",
+    "#foot-links",
+    "footer link group"
+   ]
+  ],
+  "forbid": [
+   [
+    "nav-not-list",
+    "#good-nav"
+   ],
+   [
+    "numbered-not-list",
+    "#steps-good"
+   ]
+  ]
+ },
+ "purpose": {
+  "expect": [
+   [
+    "link-purpose",
+    "Zobraziť",
+    "regression"
+   ],
+   [
+    "link-as-button",
+    "data-turbo-method",
+    "regression Zmazať"
+   ],
+   [
+    "button-purpose",
+    "Odstrániť",
+    "regression"
+   ],
+   [
+    "link-purpose-only",
+    "Dozvedieť sa viac",
+    "regression after fix: context in list items"
+   ],
+   [
+    "name-from-title-only",
+    "#qr",
+    "regression"
+   ],
+   [
+    "link-to-nowhere",
+    "#dead",
+    "regression"
+   ],
+   [
+    "link-as-button",
+    "#jsbtn",
+    "href=# with onclick"
+   ],
+   [
+    "button-as-link",
+    "#navbtn",
+    "button navigates"
+   ]
+  ],
+  "forbid": [
+   [
+    "link-purpose",
+    "Kontakt na podporu"
+   ]
+  ]
+ },
+ "forms": {
+  "expect": [
+   [
+    "asterisk-unexplained",
+    "",
+    "regression"
+   ],
+   [
+    "autocomplete-missing",
+    "#m",
+    "1.3.5 name"
+   ],
+   [
+    "autocomplete-missing",
+    "#e",
+    "1.3.5 email"
+   ],
+   [
+    "autocomplete-invalid",
+    "#t",
+    "invalid token"
+   ],
+   [
+    "password-rules-hidden",
+    "#p",
+    "3.3.2"
+   ],
+   [
+    "password-paste-blocked",
+    "#p",
+    "3.3.8"
+   ],
+   [
+    "password-autocomplete",
+    "#p",
+    "1.3.5"
+   ]
+  ],
+  "forbid": []
+ },
+ "forms-good": {
+  "expect": [],
+  "forbid": [
+   [
+    "asterisk-unexplained",
+    ""
+   ],
+   [
+    "asterisk-explained-after",
+    ""
+   ],
+   [
+    "autocomplete-missing",
+    ""
+   ],
+   [
+    "password-rules-hidden",
+    ""
+   ],
+   [
+    "password-autocomplete",
+    ""
+   ]
+  ]
+ },
+ "forms-after": {
+  "expect": [
+   [
+    "asterisk-explained-after",
+    "",
+    "house rule: explanation before the form"
+   ]
+  ],
+  "forbid": [
+   [
+    "asterisk-unexplained",
+    ""
+   ]
+  ]
+ },
+ "current-nav": {
+  "expect": [
+   [
+    "current-no-aria-current",
+    "",
+    "regression"
+   ],
+   [
+    "current-colour-only",
+    "",
+    "regression"
+   ]
+  ],
+  "forbid": []
+ },
+ "focusable": {
+  "expect": [
+   [
+    "focusable-no-role",
+    "#dis-1",
+    "regression"
+   ],
+   [
+    "focusable-no-role",
+    "#div-tab",
+    "div tabindex=0"
+   ],
+   [
+    "aria-disabled-non-widget",
+    "#dis-1",
+    "regression"
+   ],
+   [
+    "lang-part-english",
+    "Protected by ALTCHA",
+    "regression"
+   ],
+   [
+    "kbd-no-visible-focus",
+    "#file",
+    "regression"
+   ],
+   [
+    "kbd-visible-on-wrapper",
+    "#big1",
+    "focus ring drawn on the card only — must be seen through the wrapper diff"
+   ]
+  ],
+  "forbid": [
+   [
+    "lang-part-english",
+    "This sentence"
+   ],
+   [
+    "kbd-no-visible-focus",
+    "label:nth-of-type(1) > input"
+   ],
+   [
+    "kbd-no-visible-focus",
+    "#big1"
+   ]
+  ]
+ },
+ "disclosure": {
+  "expect": [
+   [
+    "disclosure-no-expanded",
+    "#acc-bad",
+    "regression"
+   ],
+   [
+    "escape-focus-lost",
+    "#lang-bad",
+    "regression"
+   ],
+   [
+    "toggle-not-keyboard",
+    "#click-only",
+    "2.1.1"
+   ]
+  ],
+  "forbid": [
+   [
+    "disclosure-no-expanded",
+    "#acc-good"
+   ],
+   [
+    "disclosure-expanded-stale",
+    "#acc-good"
+   ],
+   [
+    "escape-focus-lost",
+    "#menu-good"
+   ],
+   [
+    "escape-focus-elsewhere",
+    "#menu-good"
+   ],
+   [
+    "popup-escape-not-closing",
+    "#menu-good"
+   ]
+  ]
+ },
+ "modal": {
+  "expect": [
+   [
+    "dialog-no-role",
+    "#open-bad",
+    "regression"
+   ],
+   [
+    "dialog-focus-not-moved",
+    "#open-bad",
+    "regression"
+   ],
+   [
+    "dialog-not-modal",
+    "#open-bad",
+    "regression"
+   ],
+   [
+    "dialog-focus-escapes",
+    "#open-bad",
+    "regression"
+   ],
+   [
+    "dialog-escape-not-closing",
+    "#open-bad",
+    "house rule: best practice"
+   ]
+  ],
+  "forbid": [
+   [
+    "dialog-no-role",
+    "#open-good"
+   ],
+   [
+    "dialog-focus-not-moved",
+    "#open-good"
+   ],
+   [
+    "dialog-escape-not-closing",
+    "#open-good"
+   ],
+   [
+    "dialog-focus-not-returned",
+    "#open-good"
+   ],
+   [
+    "dialog-not-modal",
+    "#open-good"
+   ]
+  ]
+ },
+ "skip": {
+  "expect": [],
+  "forbid": [
+   [
+    "skip-link-no-focus",
+    ""
+   ],
+   [
+    "skip-link-unreliable",
+    ""
+   ],
+   [
+    "skip-link-target-missing",
+    ""
+   ],
+   [
+    "skip-link-invisible",
+    ""
+   ]
+  ]
+ },
+ "skip-broken": {
+  "expect": [
+   [
+    "skip-link-target-missing",
+    "",
+    "2.4.1"
+   ],
+   [
+    "skip-link-no-focus",
+    "",
+    "2.4.1"
+   ]
+  ],
+  "forbid": []
+ },
+ "cookie": {
+  "expect": [
+   [
+    "cookies-before-consent",
+    "_ga",
+    "tracking cookie before consent"
+   ],
+   [
+    "cookie-choice-not-remembered",
+    "",
+    "banner returns after reload"
+   ],
+   [
+    "overlay",
+    "UserWay",
+    "overlay detection"
+   ]
+  ],
+  "forbid": [
+   [
+    "cookie-not-keyboard",
+    ""
+   ],
+   [
+    "cookie-no-reject",
+    ""
+   ],
+   [
+    "skip-link-target-missing",
+    ""
+   ]
+  ]
+ },
+ "negatives": {
+  "expect": [],
+  "forbid": [
+   [
+    "autocomplete-missing",
+    "#sort"
+   ],
+   [
+    "autocomplete-missing",
+    "#state"
+   ],
+   [
+    "current-no-aria-current",
+    "Prehľad"
+   ],
+   [
+    "current-no-aria-current",
+    ""
+   ],
+   [
+    "link-purpose",
+    "zobraziť"
+   ],
+   [
+    "nav-not-list",
+    ""
+   ]
+  ]
+ },
+ "media": {
+  "expect": [
+   [
+    "media-no-captions",
+    "#v-bad",
+    "1.2.2"
+   ],
+   [
+    "media-no-controls",
+    "#v-bad",
+    "custom player"
+   ],
+   [
+    "media-autoplay-sound",
+    "#a-auto",
+    "1.4.2"
+   ],
+   [
+    "media-no-transcript",
+    "#a-auto",
+    "1.2.1"
+   ],
+   [
+    "infinite-animation",
+    "#ticker",
+    "2.2.2"
+   ]
+  ],
+  "forbid": [
+   [
+    "media-no-captions",
+    "#v-good"
+   ],
+   [
+    "media-no-description",
+    "#v-good"
+   ],
+   [
+    "media-no-controls",
+    "#v-good"
+   ]
+  ]
+ },
+ "structure": {
+  "expect": [
+   [
+    "ordered-markers-hidden",
+    "#ol-hidden",
+    "regression: <ol> with markers off and aria-hidden numbers"
+   ],
+   [
+    "ordered-as-unordered",
+    "#ul-numbered",
+    "house rule 2026-10-06: ordered content as <ul>"
+   ],
+   [
+    "numbered-not-list",
+    "aria-hidden",
+    "regression: steps outside a list with hidden numbers (1.1.1; 1.3.1)"
+   ],
+   [
+    "card-group-not-list",
+    "#cards-article",
+    "regression: article grid"
+   ],
+   [
+    "card-group-not-list",
+    "#cards-div",
+    "regression: div grid"
+   ],
+   [
+    "legend-swatch-hidden",
+    "#legend",
+    "regression: colour legend"
+   ],
+   [
+    "status-label-outside-heading",
+    "Bratislavský kraj",
+    "regression"
+   ],
+   [
+    "eyebrow-inventory",
+    "eyebrow",
+    "eyebrow inventory for the NVDA planner"
+   ],
+   [
+    "landmark-label-terms",
+    "#crumbs",
+    "regression: Drobková navigácia"
+   ],
+   [
+    "multiple-ways-info",
+    "#mapa",
+    "sitemap link „Mapa stránky“"
+   ]
+  ],
+  "forbid": [
+   [
+    "ordered-markers-hidden",
+    "#ol-good"
+   ],
+   [
+    "card-group-not-list",
+    "#cards-ul"
+   ],
+   [
+    "card-group-not-list",
+    "#steps-hidden"
+   ],
+   [
+    "legend-swatch-hidden",
+    "#legend-good"
+   ],
+   [
+    "status-label-outside-heading",
+    "Žilinský"
+   ]
+  ]
+ },
+ "cookie-bots": {
+  "expect": [
+   [
+    "cookies-before-consent",
+    "_ga",
+    "regression: banner hidden from bots must still be found (webdriver unmasked)"
+   ]
+  ],
+  "forbid": [
+   [
+    "cookie-not-keyboard",
+    ""
+   ],
+   [
+    "cookie-focus-lost",
+    ""
+   ]
+  ]
+ },
+ "password-value": {
+  "expect": [],
+  "forbid": [],
+  "files_must_not_contain": [
+   [
+    "attr-pw-fixture-7Q",
+    "password mirrored into the value attribute: dom.html, aria.yml, outerHTML snippets"
+   ],
+   [
+    "typed-pw-fixture-9Z",
+    "password set at run time: the aria snapshot prints a password textbox value in clear"
+   ],
+   [
+    "env-pw-fixture-3K",
+    "A11Y_SECRET_* value (audit_secrets.py run) shown on the page"
+   ]
+  ],
+  "files_must_contain": [
+   [
+    "visible-text-fixture",
+    "a text field value stays"
+   ]
+  ]
+ }
+}

@@ -3,11 +3,11 @@
 You will run a small skill that checks web pages, see how it works, and turn it into your own version.
 
 A **skill** is a folder with instructions for an AI assistant. This one also has a small program that opens a page in a
-browser and tests it. The program finds what a computer can find. Claude judges the results and looks for the rest. You
-decide whether Claude is right.
+browser and tests it. The program finds what a computer can find. An AI agent judges the results and looks for the rest. You
+decide whether the agent is right.
 
-**No paid Claude plan?** Claude Code is not part of the free plan. You can do steps 1, 2, 3, 5, 6B and 7 without it, and
-step 4 tells you what to do instead.
+You can use **Antigravity CLI** (`agy`, with a free plan) or **Claude Code** (`claude`, with a paid plan). Both read the same
+skills from this folder. Steps 1, 2, 3, 5, 6B and 7 need no agent at all.
 
 ## 1. Install the tools
 
@@ -37,7 +37,7 @@ Do everything in [BEFORE-CLASS.md](BEFORE-CLASS.md). It has the steps for Mac an
    every later command: `npm.cmd install`, `npm.cmd run demo`. Nothing is wrong with your computer; this is its
    normal setting.
 
-**Or let your agent do it.** Start Claude Code (or another coding agent) in the folder and write:
+**Or let your agent do it.** Start `agy` or `claude` in the folder and write:
 
 > Read GUIDE.md and do step 2, number 4, for me. Then run the demo. Tell me what each command does before you run it.
 
@@ -70,28 +70,21 @@ Now look closer:
 
 The answers are in `demo/ANSWERS.md`.
 
-## 4. Let Claude use the skill
+## 4. Let an agent use the skill
 
-In the same folder, start Claude Code:
+In the same folder, start your agent: type `agy` or `claude`. The first time, it asks you to sign in and whether you trust
+the folder. Then write:
 
-```
-claude
-```
+> Use the a11y-check skill on demo/broken.html
 
-The first time, it asks you to sign in and whether you trust the folder. Then type:
-
-```
-/a11y-check demo/broken.html
-```
-
-Claude asks before it runs the program. Read what it wants to run, then allow it. At the end, open
+The agent asks before it runs the program. Read what it wants to run, then allow it. At the end, open
 `reports/broken/findings.md` and be strict:
 
-- Did Claude find the five barriers that the program missed?
+- Did the agent find the five barriers that the program missed?
 - Did it report something that is not true? Check the quoted code.
 - Could a web author repair the page from this text alone?
 
-**Without Claude Code:** open any AI chat and attach `SKILL.md`, `finding.md` (both are in `.claude/skills/a11y-check`),
+**Without an agent:** open any AI chat and attach `SKILL.md`, `finding.md` (both are in `.claude/skills/a11y-check`),
 `report.md`, `page.html` and `page.png` (from `reports/broken`). Ask: "Follow SKILL.md from step 2 and write the findings
 here."
 
@@ -100,13 +93,13 @@ here."
 Open the folder in a text editor such as VS Code. The skill is in `.claude/skills/a11y-check`. macOS hides folders that
 start with a dot: press **Cmd + Shift + .** in Finder to show them.
 
-This is what happens when you type `/a11y-check`:
+This is what happens when you ask for the check:
 
-1. `SKILL.md` tells Claude what to do, step by step.
+1. `SKILL.md` tells the agent what to do, step by step.
 2. `scripts/check.mjs` opens the page and runs every file in `checks/`.
 3. The program writes `report.md`: what it found.
-4. `references/finding.md` tells Claude how to write it up.
-5. Claude writes `findings.md`. You check it and hand it over.
+4. `references/finding.md` tells the agent how to write it up.
+5. The agent writes `findings.md`. You check it and hand it over.
 
 Read `SKILL.md` first. It is plain English, not code.
 
@@ -118,10 +111,10 @@ Do A, B and C in this order. Each one changes one file.
 
 In `SKILL.md`, change the two lines at the top:
 
-- `name:` is the command. With `name: anna-check` you type `/anna-check`. Use small letters and hyphens.
-- `description:` tells Claude **when** to use the skill. Write the words people would really say.
+- `name:` is what you call it: "Use the anna-check skill". Use small letters and hyphens.
+- `description:` tells the agent **when** to use the skill. Write the words people would really say.
 
-Leave the folder name as it is. Start `claude` again and try your command.
+Leave the folder name as it is. Start your agent again and try it.
 
 ### B. Add a check
 
@@ -148,7 +141,7 @@ check notices it. W3C calls this failure [F30](https://www.w3.org/WAI/WCAG22/Tec
 4. Run `npm run check demo/fixed.html`. It must still find nothing. **A check that reports a good page is worse than no
    check.**
 
-You can also ask Claude to write a check. Tell it how you will test it:
+You can also ask your agent to write a check. Tell it how you will test it:
 
 > Add a check to the a11y-check skill that finds images whose alternative text is a file name. Start from
 > checks/_template.mjs. It must report demo/broken.html and must not report demo/fixed.html. Run both and show me the
@@ -180,11 +173,39 @@ For each one, first add the barrier to a copy of `broken.html`. Otherwise you ca
 Keep `LICENSE` and `NOTICE.md` in your version and write what you changed. You may share your version, but not sell it or use
 it for paid work: the licence is CC BY-NC 4.0.
 
+## 8. Listen to the page with a screen reader (PC)
+
+The program reads code. A screen reader shows what a blind person really hears. `demo/nvda-scenario.json` is a ready test: open
+it and read it, every field is explained at the top.
+
+**This test presses real keys on your computer.** Save your work and close other programs first. Keep your hands off the
+keyboard and mouse until it ends, about two minutes. To stop it, click another window. Your own NVDA settings are not
+changed.
+
+Start your agent and write:
+
+> Use the a11y-nvda skill to run demo/nvda-scenario.json. Tell me what will happen before you start.
+
+Then open `reports/nvda/campus-bikes.txt` and answer:
+
+- How many headings did NVDA find? How many do you see on the page?
+- What did NVDA say for the map?
+- Could this person book a bike?
+
+**On a Mac:** turn on VoiceOver with **Cmd + F5**, open `demo/broken.html` in Safari and do the steps marked `do` by hand. For the
+next heading press **Control + Option + Cmd + H**, for the next form field **Control + Option + Cmd + J**.
+
+Make your own test: copy the file, change `page` to `demo/fixed.html` and run it again. What is different?
+
+## 9. Go further
+
+[SKILLS.md](SKILLS.md) lists the professional skills in this project and the public documents that come with them.
+
 ## Before you check a real website
 
 - Check public pages only. Do not sign in, and do not use the skill to send forms.
 - Check a few pages, not a whole site in a loop.
-- With Claude, the content of the page goes to Anthropic. Do not check pages with personal data.
+- With an agent, the content of the page goes to the company that runs it (Google or Anthropic). Do not check pages with personal data.
 - Show the owner the findings before you publish them.
 - Never write "this page is accessible". Say what you checked and what you did not.
 
@@ -192,10 +213,10 @@ it for paid work: the licence is CC BY-NC 4.0.
 
 | You see | Do this |
 |---|---|
-| `node` or `claude` is not found | Close the terminal, open a new one. If it does not help, install it again. |
+| `node`, `agy`, `claude` or `python` is not found | Close the terminal, open a new one. If it does not help, install it again. |
 | Windows: "running scripts is disabled on this system" | Type `npm.cmd` instead of `npm`, for example `npm.cmd run demo`. |
 | `Cannot find package 'playwright'` | You skipped `npm install`, or the terminal is in another folder. |
 | `No browser found` | Install Chrome, or run `npx playwright install --only-shell chromium` (Windows, if scripts are disabled: `npx.cmd`). |
-| `/a11y-check` is not in the list | You started `claude` in another folder. Close it, open the terminal in the project folder, start again. |
+| The agent does not know the skill | You started it in another folder. Close it, open the terminal in the project folder, start again. |
 | `ERROR  alt-filename.mjs: …` | Your check has a mistake. The message says what is wrong and in which line. The other checks still work. |
 | A live page gives an error or an empty report | Some websites block automatic browsers. Choose another page. |

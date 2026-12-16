@@ -1,0 +1,15 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Cookies pred robotmi – fixture</title><link rel="stylesheet" href="_base.css">
+<style>#cb{position:fixed;left:0;right:0;bottom:0;background:#111827;color:#fff;padding:16px}#cb button{margin-right:8px}</style></head><body>
+<!-- an audited site 2026-10-05: vanilla-cookieconsent (hideFromBots) shows no banner while navigator.webdriver is true, so the
+     harness never saw it. The cookie interaction must unmask the flag and find the banner. -->
+<main><h1>Cookies pred robotmi</h1><p><a href="#a">Odkaz 1</a> <a href="#b">Odkaz 2</a></p></main>
+<script>
+document.cookie = '_ga=GA1.1.456;path=/';   // set before any choice → cookies-before-consent once the banner is found
+if (!navigator.webdriver && !/consent=/.test(document.cookie)) {
+  const cb = document.createElement('div'); cb.id = 'cb'; cb.setAttribute('role', 'dialog'); cb.setAttribute('aria-label', 'Súhlas s cookies');
+  cb.innerHTML = '<p>Používame súbory cookie na analýzu návštevnosti.</p><button type="button" id="acc">Prijať všetko</button><button type="button" id="rej">Odmietnuť</button>';
+  document.body.appendChild(cb);
+  const done = () => { document.cookie = 'consent=1;path=/'; cb.remove(); };
+  cb.querySelector('#acc').onclick = done; cb.querySelector('#rej').onclick = done;
+}
+</script></body></html>

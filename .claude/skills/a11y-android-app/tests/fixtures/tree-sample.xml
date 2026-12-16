@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- Synthetic uiautomator dump for test_android_check.py, at 160 dpi (1 px = 1 dp). One case per check. -->
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="org.example" content-desc="" clickable="false" focusable="false" enabled="true" bounds="[0,0][1000,1000]">
+    <node index="0" text="" resource-id="org.example:id/menu" class="android.widget.ImageButton" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[0,0][48,48]" />
+    <node index="1" text="More" resource-id="" class="android.widget.Button" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[100,0][200,48]" />
+    <node index="2" text="More" resource-id="" class="android.widget.Button" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[300,0][400,48]" />
+    <node index="3" text="" hint="Email" resource-id="org.example:id/email" class="android.widget.EditText" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[0,100][400,148]" />
+    <node index="4" text="" hint="" resource-id="org.example:id/phone" class="android.widget.EditText" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[0,200][400,248]" />
+    <node index="5" text="" resource-id="org.example:id/a" class="android.widget.ImageView" package="org.example" content-desc="Star" clickable="true" focusable="true" enabled="true" bounds="[300,300][316,316]" />
+    <node index="6" text="" resource-id="org.example:id/b" class="android.widget.ImageView" package="org.example" content-desc="Heart" clickable="true" focusable="true" enabled="true" bounds="[318,300][334,316]" />
+    <node index="7" text="" resource-id="org.example:id/c" class="android.widget.ImageView" package="org.example" content-desc="Info" clickable="true" focusable="true" enabled="true" bounds="[800,800][816,816]" />
+    <node index="8" text="Save" resource-id="" class="android.widget.Button" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[0,500][100,540]" />
+    <node index="9" text="" resource-id="org.example:id/card" class="android.view.ViewGroup" package="org.example" content-desc="" clickable="true" focusable="true" enabled="true" bounds="[0,600][400,700]">
+      <node index="0" text="Ticket Bratislava–Košice" resource-id="" class="android.widget.TextView" package="org.example" content-desc="" clickable="false" focusable="false" enabled="true" bounds="[10,610][390,690]" />
+    </node>
+    <node index="10" text="" resource-id="org.example:id/logo" class="android.widget.ImageView" package="org.example" content-desc="Example logo" clickable="false" focusable="true" enabled="true" bounds="[500,500][700,700]" />
+  </node>
+</hierarchy>

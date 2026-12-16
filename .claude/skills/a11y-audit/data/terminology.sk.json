@@ -1,0 +1,17 @@
+[
+ {
+  "wrong": "drobkov[áéúa]\\s+navigáci",
+  "right": "omrvinková navigácia",
+  "source": "ID-SK komponent Omrvinková navigácia (idsk.gov.sk/komponenty/omrvinkova-navigacia)"
+ },
+ {
+  "wrong": "breadcrumbs?",
+  "right": "omrvinková navigácia",
+  "source": "ID-SK (English term in a Slovak interface)"
+ },
+ {
+  "wrong": "čítačk[aouyeé]",
+  "right": "čítač obrazovky",
+  "source": "house terminology (software screen reader; „čítačka“ is a hardware reader)"
+ }
+]

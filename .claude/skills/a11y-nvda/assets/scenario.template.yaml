@@ -1,0 +1,46 @@
+# NVDA scenario for nvda_drive.py run (a11y-nvda). Written by the planner (agents.nvda_planner); the re-test file
+# uses the same format with `round: retest` and a `reason` per scenario. Keys only from references/nvda/audit-keys.md.
+site: https://example.sk
+round: first            # first | retest  (retest runs once per audit; nvda/state.json records it)
+engine: {synth: espeak, voice: sk, rate: 100, rateBoost: true, reportLanguage: true}   # nvda_config.py check
+browsers: [chrome-portable, firefox-portable]   # the FIRST is primary and runs every scenario (Chrome — house rule
+                                               # 12. 11. 2026); a further browser runs only scenarios with
+                                               # second_browser.run: true (references/scenarios.md → Second browser).
+                                               # `nvda_drive.py plan <file>` shows per browser what runs and how long.
+scenarios:
+  - id: S01-entry-language
+    why: catalogue 1 — mandatory
+    second_browser: {run: true, benefit: "language switching per lang differs between the engines' voices"}
+    page: /
+    title: Example                      # goto warns when the window title does not contain it
+    steps:
+      - {keys: [NVDA+t], record: window title}
+      - {keys: [control+home, NVDA+downArrow], until: "<last sentence of the first section>", record: language marks and spoken language names}
+  - id: S02-skip-link
+    why: catalogue 2 — mandatory, both directions
+    page: /
+    steps:
+      - {keys: [control+home], record: "the first element — the caret lands on it", expect: "same page, link, Preskočiť na hlavný obsah"}
+      - {keys: [tab], record: "the stop after the caret (not the first Tab stop — that is checked keyboard-only)", expect: "the first control after the skip link"}
+      - {keys: [shift+tab], record: reverse onto the skip link, expect: "Preskočiť na hlavný obsah, link, focused"}
+      - {keys: [shift+tab], record: where focus goes before the skip link}
+      - {keys: [tab, enter, NVDA+tab], record: focus after activation, expect: inside main, shot: skip-activated}
+    follow_up: "if control+home does not announce the skip link: NVDA+tab, record what has the focus and the caret, then tab again"
+  - id: S03-headings
+    why: catalogue 3 — mandatory; candidate <key> (heading levels)
+    second_browser: {run: false, benefit: "headings are engine-independent"}
+    page: /faq
+    steps:
+      - {keys: [control+home]}
+      - {keys: [h], repeat: 80, record: every heading with its level and the count}   # stops at „no next heading“
+  - id: S04-menu-button
+    why: catalogue 6 — responsive menu; `until` is a precondition – when the target is not heard, run stops here
+    page: /
+    steps:
+      - {keys: [control+0, control+numpadplus, control+numpadplus, control+numpadplus, control+numpadplus, control+numpadplus, control+numpadplus, control+numpadplus, control+numpadplus], wait: 1.1, record: zoom (Chrome 400 %; Firefox needs 15 presses for 300 %)}
+      - {keys: [control+home]}
+      - {keys: [tab], repeat: 6, until: "Menu \\| button", record: the menu button}   # missed → scenario stops, no Enter below
+      - {keys: [enter], record: expanded}
+      # until_optional: true on a step lets the scenario go on when the target is not heard (only before harmless keys)
+  # - id: R01-…            # in retest.yaml
+  #   reason: "first run: skip link never a Tab stop (caret on it, transcript line 121)"

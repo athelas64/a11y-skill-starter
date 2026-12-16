@@ -1,3 +1,8 @@
 node_modules/
 reports/
+audits/
+__pycache__/
+*.pyc
 .DS_Store
+.claude/skills/a11y-audit/tools/
+.claude/settings.local.json

@@ -1,0 +1,10 @@
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><title>Modálne okná – fixture</title><link rel="stylesheet" href="_base.css">
+<style>#overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}#overlay>div{background:#fff;padding:24px;width:60vw;height:60vh}[hidden]{display:none!important}</style></head><body>
+<main><h1>Modálne okná</h1>
+<button type="button" id="open-bad" onclick="document.getElementById('overlay').hidden=false">Otvoriť podpisovanie</button>
+<a href="#behind">Odkaz za oknom</a>
+<button type="button" id="open-good" onclick="document.getElementById('dlg').showModal()">Otvoriť nastavenia</button>
+</main>
+<div id="overlay" hidden><div><h3>AGP Portal</h3><button type="button" onclick="document.getElementById('overlay').hidden=true">×</button><p>Obsah okna.</p></div></div>
+<dialog id="dlg" aria-labelledby="dlg-h"><h2 id="dlg-h">Nastavenia</h2><p>Text.</p><button type="button" onclick="this.closest('dialog').close()">Zavrieť</button></dialog>
+</body></html>
