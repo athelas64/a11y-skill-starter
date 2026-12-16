@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- The repaired version of broken.html. Compare the two files. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrow a bike – Campus Bikes</title>
+<style>
+  body { font: 1.1rem/1.5 system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 1rem; color: #222; background: #fff; }
+  a { color: #0b5394; }
+  :focus-visible { outline: 3px solid #a3262a; outline-offset: 3px; }
+  img { max-width: 100%; height: auto; }
+  .note { color: #595959; }
+  h2 { font-size: 1.5rem; margin: 2rem 0 .5rem; }
+  label { display: block; margin: 1rem 0 .25rem; }
+  input { font: inherit; padding: .4rem; border: 1px solid #666; max-width: 100%; box-sizing: border-box; }
+  button { font: inherit; display: block; margin-top: 1rem; padding: .6rem 1.2rem; border: 0; background: #12394d; color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><p>Campus Bikes</p></header>
+<main>
+  <h1>Borrow a bike</h1>
+  <img src="bike.svg" width="320" height="200" alt="">
+  <p>Students can borrow a bike for one day. Bring your student card.</p>
+  <p class="note">Bikes must be returned before 18:00.</p>
+
+  <h2>Where to find us</h2>
+  <img src="map.svg" width="320" height="200" alt="Map: the bike stand is north of the river, where the two main roads cross.">
+  <p>We are in the courtyard, next to the library.</p>
+  <p><a href="#hours">See the opening hours</a></p>
+
+  <h2 id="hours">Opening hours</h2>
+  <p>Monday to Friday, 8:00 to 18:00.</p>
+
+  <h2>Book a bike</h2>
+  <form id="booking">
+    <label for="name">Name (required)</label>
+    <input type="text" name="name" id="name" autocomplete="name" required>
+    <label for="phone">Phone (optional)</label>
+    <input type="tel" name="phone" id="phone" autocomplete="tel">
+    <button type="submit">Book</button>
+    <p id="result" role="status"></p>
+  </form>
+</main>
+<script>
+  // The page does not change and the focus stays on the button; role="status" lets a screen reader announce the result.
+  document.getElementById('booking').addEventListener('submit', (event) => {
+    event.preventDefault();
+    document.getElementById('result').textContent = 'Your bike is booked.';
+  });
+</script>
+</body>
+</html>

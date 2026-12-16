@@ -1,0 +1,19 @@
+{
+  "name": "a11y-skill-starter",
+  "version": "1.0.0",
+  "description": "A small accessibility-checking skill for Claude Code that students can run, read and change",
+  "private": true,
+  "type": "module",
+  "license": "CC-BY-NC-4.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node .claude/skills/a11y-check/scripts/check.mjs",
+    "demo": "node .claude/skills/a11y-check/scripts/check.mjs demo/broken.html",
+    "test": "node test/test.mjs",
+    "update-wcag": "node .claude/skills/a11y-check/scripts/update-wcag.mjs"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.66.0"
+  }
+}

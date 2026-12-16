@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- TEACHING FIXTURE: this page has barriers on purpose. Never copy code from it. The repaired page is fixed.html. -->
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Bikes</title>
+<style>
+  body { font: 1.1rem/1.5 system-ui, sans-serif; max-width: 46rem; margin: 0 auto; padding: 1rem; color: #222; background: #fff; }
+  a, input, .button { outline: none; }
+  a { color: #0b5394; }
+  img { max-width: 100%; height: auto; }
+  .note { color: #a6a6a6; }
+  .heading { font-size: 1.5rem; font-weight: bold; margin: 2rem 0 .5rem; }
+  .required { color: #c00000; }
+  label, .field { display: block; margin: 1rem 0 .25rem; }
+  input { font: inherit; padding: .4rem; border: 1px solid #666; }
+  .button { display: inline-block; margin-top: 1rem; padding: .6rem 1.2rem; background: #12394d; color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><p>Campus Bikes</p></header>
+<main>
+  <h1>Borrow a bike</h1>
+  <img src="bike.svg" width="320" height="200">
+  <p>Students can borrow a bike for one day. Bring your student card.</p>
+  <p class="note">Bikes must be returned before 18:00.</p>
+
+  <p class="heading">Where to find us</p>
+  <img src="map.svg" width="320" height="200" alt="IMG_2041.jpg">
+  <p>We are in the courtyard, next to the library.</p>
+  <p><a href="#hours">Click here</a></p>
+
+  <p class="heading" id="hours">Opening hours</p>
+  <p>Monday to Friday, 8:00 to 18:00.</p>
+
+  <p class="heading">Book a bike</p>
+  <p>Fields in red are required.</p>
+  <form>
+    <span class="field required">Name</span>
+    <input type="text" name="name">
+    <label for="phone">Phone</label>
+    <input type="tel" name="phone" id="phone" autocomplete="tel">
+    <div class="button" onclick="document.getElementById('result').textContent = 'Your bike is booked.'">Book</div>
+    <p id="result"></p>
+  </form>
+</main>
+</body>
+</html>
