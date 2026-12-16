@@ -36,7 +36,7 @@ An automatic check finds only some barriers. A report without findings does not 
 
 ## Licence
 
-© 2026 Milan Regec, Faculty of Arts, Comenius University Bratislava.
+© 2026 Milan Regec.
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): use it, change it and share it, name the author, and do not
 use it commercially. Full text in [LICENSE](LICENSE).
 

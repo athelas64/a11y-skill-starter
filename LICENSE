@@ -1,5 +1,5 @@
 a11y-skill-starter
-Copyright (c) 2026 Milan Regec, Faculty of Arts, Comenius University Bratislava
+Copyright (c) 2026 Milan Regec
 
 This project was made for teaching. It is licensed under the Creative Commons
 Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
@@ -10,8 +10,8 @@ licence, say what you changed, and do not use it commercially. This summary does
 not replace the licence, which follows in full.
 
 Name the author like this:
-Regec, M. (2026). a11y-skill-starter. Faculty of Arts, Comenius University
-Bratislava. CC BY-NC 4.0.
+Regec, M. (2026). a11y-skill-starter. CC BY-NC 4.0.
+https://github.com/athelas64/a11y-skill-starter
 
 Not covered by this licence: the W3C material listed in NOTICE.md, and the
 packages that npm installs. They keep their own licences.
