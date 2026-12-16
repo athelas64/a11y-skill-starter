@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Helpers shared by the new-audit scripts (build_new, create_todos, gh_bodies, gh_apply, check_quotes).
 
-All of them run with the audit folder as the working directory and read its brief, AUDIT.md (older folders:
+All of them run with the audit folder as the working directory and read its brief, audit.yaml (older folders:
 audit.json; schema and example: references/new-audit.md, assets/audit.example.json).
 """
 import glob, json, os, re, subprocess, sys
@@ -24,7 +24,7 @@ def sev_index(sev):
 
 
 def language(cfg):
-    """The brief's output language (sk | en); folders without AUDIT.md are Slovak."""
+    """The brief's output language (sk | en); folders without audit.yaml are Slovak."""
     return (cfg.get('brief') or {}).get('language') or 'sk'
 
 
@@ -33,8 +33,9 @@ AUDIT_SCRIPTS = os.path.join(HERE, '..', '..', 'a11y-audit', 'scripts')   # both
 
 def load_config(path='audit.json'):
     """The audit brief in the shape these scripts use (title, basecamp, groups, metadata, fill, list_notes, github).
-    Prefers AUDIT.md (read through a11y-audit's audit_config, defaults applied); older folders keep audit.json."""
-    if os.path.exists('AUDIT.md'):
+    Prefers audit.yaml or the older AUDIT.md (read through a11y-audit's audit_config, defaults applied); the oldest
+    folders keep audit.json."""
+    if os.path.exists('audit.yaml') or os.path.exists('AUDIT.md'):
         sys.path.insert(0, os.path.abspath(AUDIT_SCRIPTS))
         from audit_config import load
         cfg = load('.')
@@ -46,14 +47,25 @@ def load_config(path='audit.json'):
         out['basecamp'] = bc_cfg
         return out
     if not os.path.exists(path):
-        raise SystemExit('Neither AUDIT.md nor audit.json in %s — run a11y-audit/scripts/audit_config.py init'
+        raise SystemExit('No brief (audit.yaml) in %s — run a11y-audit/scripts/audit_config.py init'
                          % os.getcwd())
     return json.load(open(path, encoding='utf-8'))
 
 
+def brief_name(folder='.'):
+    """The file(s) of the brief in this folder, as Markdown code, for texts that send somebody to read it."""
+    sys.path.insert(0, os.path.abspath(AUDIT_SCRIPTS))
+    from audit_config import PROSE, brief_path
+    path = brief_path(folder)
+    names = [os.path.basename(path)] if path else ['audit.json']
+    if names[0] == 'audit.yaml' and os.path.exists(os.path.join(folder, PROSE)):
+        names.append(PROSE)
+    return ' and '.join(f'`{n}`' for n in names)
+
+
 def publishable(key, channel, cfg=None):
     """Does the brief's publish_classes let this finding (out/<key>.meta.json 'class', default failure) into the channel
-    (basecamp | github | report)? Folders without AUDIT.md (audit.json) publish everything, as before."""
+    (basecamp | github | report)? Folders without audit.yaml (audit.json) publish everything, as before."""
     cfg = cfg or load_config()
     brief = cfg.get('brief')
     if not brief:

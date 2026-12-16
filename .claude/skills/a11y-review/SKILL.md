@@ -33,9 +33,9 @@ severity (§7); `finding-structure-en.md` is the English counterpart.
 | A new audit: findings come from testing (usually the a11y-audit skill) and nothing exists in Basecamp yet | **Mode B** — `references/new-audit.md` |
 | Findings already in Basecamp should also become GitHub issues | **Mode C** — `references/github-mirror.md` |
 
-Modes B and C run in the audit's own folder and read its brief **`AUDIT.md`** (Basecamp ids, groups, metadata
+Modes B and C run in the audit's own folder and read its brief, **`audit.yaml`** and `instructions.md` (Basecamp ids, groups, metadata
 table, GitHub repo and conventions, output language, publish classes) through a11y-audit's `audit_config.py`; older
-folders still have `audit.json` (`assets/audit.example.json`), which the scripts read when there is no `AUDIT.md`.
+folders still have `audit.json` (`assets/audit.example.json`), which the scripts read when there is neither `audit.yaml` nor an older `AUDIT.md`.
 Nothing project-specific lives in the scripts.
 
 Every finding has a **class** in its draft front matter — `failure` (violates a criterion), `best-practice`
@@ -193,11 +193,11 @@ paths (`apply_notes.py`, `gh_apply.py refs`).
 | `references/finding-structure.md` | always, before drafting — the output contract |
 | `references/finding-structure-en.md` | when the brief says `language: en` — the same contract in English |
 | `references/finding-id.md` | before publishing or retesting — finding IDs, the fixed severity scale, search codes, the footer, ledgers, the non-destructive backfill |
-| `references/new-audit.md` | Mode B: folder layout, the brief (`AUDIT.md`; `audit.json` in older folders), draft conventions, the full sequence |
+| `references/new-audit.md` | Mode B: folder layout, the brief (`audit.yaml`; `AUDIT.md` or `audit.json` in older folders), draft conventions, the full sequence |
 | `references/github-mirror.md` | Mode C: conventions, image upload, redaction, verification |
 | `references/final-review.md` | the final reviewer's instructions and result format (copied into its brief by `final_review.py`) |
 | `../a11y-check/references/wcag.json` | classifying: WCAG 2.2 criteria and the common failures from W3C |
 | `assets/list-notes.example.md` | starting point for the Basecamp list description |
-| `assets/audit.example.json` | the older brief format (folders without `AUDIT.md`); new audits start from a11y-audit's `assets/AUDIT.template.md` |
+| `assets/audit.example.json` | the oldest brief format; new audits start from a11y-audit's `assets/audit.template.yaml` |
 
 

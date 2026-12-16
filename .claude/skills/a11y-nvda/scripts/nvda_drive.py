@@ -22,7 +22,7 @@ that only quitting NVDA closes; the Windows session must stay connected (over RD
 --confirmed = the user has said go in this conversation, after being told that keyboard and mouse must stay
 untouched and that nothing else may take the focus (update dialogs, notifications, other agents, scheduled jobs).
 Without it, nvda-start and launch refuse — an unattended run must never start on an assumption. The one exception
-is a go given in advance: run from an audit folder whose AUDIT.md has nvda.enabled and nvda.wait_for_go: false.
+is a go given in advance: run from an audit folder whose audit.yaml has nvda.enabled and nvda.wait_for_go: false.
     python nvda_drive.py key KEY [KEY …] [--expect browser|any] [--wait S] [--quiet S] [--each]
                          [--repeat N] [--stop-on REGEX] [--until REGEX]
                          keys in NVDA's notation: tab, shift+tab, NVDA+tab, control+l, enter, h, downArrow.
@@ -111,7 +111,7 @@ BROWSERS = {
 }
 BROWSERS['edge'] = (r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe', 'msedge.exe')
 _user_chrome = Path(os.environ.get('LOCALAPPDATA', '')) / 'Google' / 'Chrome' / 'Application' / 'chrome.exe'
-if not Path(BROWSERS['chrome'][0]).exists() and _user_chrome.exists():
+if not Path(BROWSERS['chrome'][0]).exists() and _user_chrome.exists():      # Chrome installed for one user only
     BROWSERS['chrome'] = (str(_user_chrome), 'chrome.exe')
 FIREFOX_PREFS = {
     'browser.aboutwelcome.enabled': False, 'trailhead.firstrun.didSeeAboutWelcome': True,
@@ -472,10 +472,10 @@ GO_NOTE = ('refused: an unattended run needs the user\'s explicit go. Tell them 
 
 
 def brief_go():
-    """The go given in advance: AUDIT.md in the audit folder (A11Y_CWD or the current folder) with NVDA enabled and
+    """The go given in advance: audit.yaml (or an older AUDIT.md) in the audit folder (A11Y_CWD or the current folder) with NVDA enabled and
     nvda.wait_for_go: false. Read through a11y-audit's audit_config (sibling skill folder)."""
     folder = os.environ.get('A11Y_CWD') or os.getcwd()
-    if not Path(folder, 'AUDIT.md').exists():
+    if not any(Path(folder, n).exists() for n in ('audit.yaml', 'AUDIT.md')):
         return False
     skills = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     sys.path.insert(0, os.path.join(skills, 'a11y-audit', 'scripts'))
@@ -483,10 +483,10 @@ def brief_go():
         from audit_config import load
         n = load(folder).get('nvda') or {}
     except Exception as e:                       # a broken brief never counts as a go
-        print(f'note: could not read {folder}/AUDIT.md ({e}) — pass --confirmed after the go of the user', file=sys.stderr)
+        print(f'note: could not read the brief in {folder} ({e}) — pass --confirmed after the go of the user', file=sys.stderr)
         return False
     if n.get('enabled') and n.get('wait_for_go') is False:
-        print(f'go: given in advance by the brief ({folder}/AUDIT.md, nvda.wait_for_go: false)')
+        print(f'go: given in advance by the brief in {folder} (nvda.wait_for_go: false)')
         return True
     return False
 
@@ -721,15 +721,17 @@ def load_yaml(path):
 
 
 def page_url(base, page):
-    """'/path' on the site, a full address, or a file in the project folder."""
+    """'/path' on the site, a full address, or a local file (relative to the current folder)."""
     if page.startswith('/'):
         return base + page
     if re.match(r'^[a-z][a-z0-9+.-]+:', page, re.I):
         return page
     f = Path(os.path.abspath(page))
-    if not f.exists():
-        sys.exit(f'{page} is not a file here; write a whole address for a live page')
-    return f.as_uri()
+    if f.exists():
+        return f.as_uri()
+    if '.' in page.split('/')[0] and not page.lower().endswith(('.html', '.htm')):      # example.org/page
+        return page
+    sys.exit(f'{page} is not a file here; write a whole address for a live page')
 
 
 def scenario_keys(scn):

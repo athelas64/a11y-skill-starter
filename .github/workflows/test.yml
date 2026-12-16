@@ -23,6 +23,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m compileall -q .claude/skills
       - run: python .claude/skills/a11y-android-app/tests/test_android_check.py
+      - run: python .claude/skills/a11y-audit/tests/test_brief.py
       - run: python .claude/skills/a11y-review/scripts/finding_ids.py selftest
       - if: runner.os == 'Windows'
         run: |

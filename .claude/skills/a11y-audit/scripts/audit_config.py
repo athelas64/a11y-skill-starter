@@ -1,14 +1,18 @@
 # -*- coding: utf-8 -*-
-"""AUDIT.md — the brief of one accessibility audit (YAML front matter + free-text instructions).
+"""The brief of one accessibility audit: audit.yaml (the settings) and instructions.md (the user's own words).
 
-    python audit_config.py init [folder]      copy the template into a folder without AUDIT.md, then stop
+    python audit_config.py init [folder]      copy the two templates into a folder without a brief, then stop
     python audit_config.py check [folder]     validate; lists what is missing (exit 2) or prints a summary (exit 0)
     python audit_config.py show [folder]      the resolved brief (defaults filled in) as JSON
     python audit_config.py get KEY [folder]   one value, dotted path (e.g. agents.nvda_driver)
-    python audit_config.py migrate [folder]   write AUDIT.md from an older audit.json (audit.json is kept)
+    python audit_config.py migrate [folder]   bring an older brief into this form: splits AUDIT.md (renamed to AUDIT.md.old)
+                                              or converts audit.json (kept)
 
-Other scripts: `from audit_config import load` → dict with defaults applied (`_instructions` = the prose part,
-`_folder` = the audit folder). Both skills read the brief through this module.
+Until December 2026 the brief was one file, AUDIT.md: YAML between two "---" lines, then Markdown. Such folders still work.
+
+Other scripts: `from audit_config import load` → dict with defaults applied (`_instructions` = instructions.md,
+`_folder` = the audit folder); `brief_path(folder)` → the file with the settings, or None. All skills read the brief
+through this module.
 """
 import copy
 import json
@@ -17,11 +21,18 @@ import re
 import shutil
 import sys
 
-import yaml
+try:
+    import yaml
+except ImportError:
+    sys.exit(f'PyYAML is not installed in this Python ({sys.executable}, {sys.version.split()[0]}). Use a Python that has it '
+             '(on Windows `py -0` lists the installed ones, then e.g. `py -3.14 …`) or install it: python -m pip install pyyaml')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEMPLATE = os.path.join(HERE, '..', 'assets', 'AUDIT.template.md')
-NAME = 'AUDIT.md'
+TEMPLATE = os.path.join(HERE, '..', 'assets', 'audit.template.yaml')
+PROSE_TEMPLATE = os.path.join(HERE, '..', 'assets', 'instructions.template.md')
+NAME = 'audit.yaml'                # the settings
+PROSE = 'instructions.md'          # the user's own words
+OLD = 'AUDIT.md'                   # both in one file, until December 2026
 
 OBJECTS = {'web': 'ready', 'documents': 'ready', 'email': 'ready', 'mobile': 'ready', 'software': 'planned'}
 PLATFORMS = {'android': 'ready', 'ios': 'planned'}                 # object: mobile — a11y-android-app; iOS needs a Mac
@@ -95,18 +106,46 @@ def broken_links_settings(v):
     return out
 
 
+def brief_path(folder='.'):
+    """The file that holds the settings: audit.yaml, else an older AUDIT.md with a YAML block, else None."""
+    path = os.path.join(folder, NAME)
+    if os.path.exists(path):
+        return path
+    path = os.path.join(folder, OLD)
+    # a Markdown report that happens to be called AUDIT.md is not a brief
+    return path if os.path.exists(path) and open(path, encoding='utf-8-sig').read(4).startswith('---') else None
+
+
+def parse(text, name, first_line=1):
+    try:
+        data = yaml.safe_load(text) or {}
+    except yaml.YAMLError as e:
+        mark = getattr(e, 'problem_mark', None)
+        raise SystemExit(f'{name}: not valid YAML' + (f', line {mark.line + first_line}' if mark else '')
+                         + f': {getattr(e, "problem", None) or e}. Check the indentation (spaces, no tabs) and the colons.')
+    if not isinstance(data, dict):
+        raise SystemExit(f'{name}: expected settings in the form "key: value"')
+    return data
+
+
 def split(text):
-    m = re.match(r'^---\s*\n(.*?)\n---\s*\n?(.*)$', text, re.S)
+    """An old AUDIT.md → (YAML text, Markdown text)."""
+    m = re.match(r'^\ufeff?---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)(.*)$', text, re.S)
     if not m:
-        raise SystemExit(f'{NAME}: the YAML block between the first two "---" lines is missing')
-    return (yaml.safe_load(m.group(1)) or {}), m.group(2).strip()
+        raise SystemExit(f'{OLD}: the YAML block between the first two "---" lines is missing')
+    return m.group(1), m.group(2).strip()
 
 
 def raw(folder='.'):
-    path = os.path.join(folder, NAME)
-    if not os.path.exists(path):
+    path = brief_path(folder)
+    if path is None:
         return None, None
-    return split(open(path, encoding='utf-8').read())
+    text = open(path, encoding='utf-8-sig').read()
+    if os.path.basename(path) == OLD:
+        block, prose = split(text)
+        return parse(block, OLD, 2), prose
+    prose = os.path.join(folder, PROSE)
+    return parse(text, NAME), (open(prose, encoding='utf-8-sig').read().strip() if os.path.exists(prose) else '')
 
 
 def load(folder='.'):
@@ -317,28 +356,39 @@ def mobile_problems(m, missing, invalid, notes):
 
 
 def init(folder):
-    path = os.path.join(folder, NAME)
-    if os.path.exists(path):
-        print(f'{NAME} already exists — run: check')
+    path, prose = os.path.join(folder, NAME), os.path.join(folder, PROSE)
+    if brief_path(folder):
+        print(f'{brief_path(folder)} already exists — run: check')
         return 1
     os.makedirs(folder, exist_ok=True)
     shutil.copyfile(TEMPLATE, path)
+    if not os.path.exists(prose):
+        shutil.copyfile(PROSE_TEMPLATE, prose)
     hint = ' (an audit.json exists here — `migrate` fills the template from it instead)' \
         if os.path.exists(os.path.join(folder, 'audit.json')) else ''
-    print(f'Copied the template to {os.path.abspath(path)}{hint}.\n'
-          f'Fill it in, then call the skill again — it reads the brief before anything else.')
+    print(f'Copied the templates to {os.path.abspath(folder)}{hint}:\n'
+          f'  {NAME}  the settings — fill these in\n  {PROSE}  anything you want to say in your own words (optional)\n'
+          f'Then call the skill again — it reads both before anything else.')
     return 0
 
 
 def migrate(folder):
     src = os.path.join(folder, 'audit.json')
-    path = os.path.join(folder, NAME)
+    path, prose_path, old_md = (os.path.join(folder, n) for n in (NAME, PROSE, OLD))
+    for p in (path, prose_path):
+        if os.path.exists(p):
+            raise SystemExit(f'{os.path.basename(p)} already exists — nothing changed')
+    if brief_path(folder):                        # AUDIT.md: both parts are kept word for word, comments included
+        block, prose = split(open(old_md, encoding='utf-8-sig').read())
+        parse(block, OLD, 2)
+        open(path, 'w', encoding='utf-8', newline='\n').write(block + '\n')
+        open(prose_path, 'w', encoding='utf-8', newline='\n').write(prose + '\n')
+        os.replace(old_md, old_md + '.old')
+        print(f'{OLD} split into {NAME} and {PROSE}; the original is kept as {OLD}.old')
+        return
     if not os.path.exists(src):
-        raise SystemExit('no audit.json to migrate')
-    if os.path.exists(path):
-        raise SystemExit(f'{NAME} already exists — not overwritten')
+        raise SystemExit('nothing to migrate: no AUDIT.md with a YAML block and no audit.json')
     old = json.load(open(src, encoding='utf-8'))
-    tpl_data, prose = split(open(TEMPLATE, encoding='utf-8').read())
     data = {'id': os.path.basename(os.path.abspath(folder)).lower(), 'title': old.get('title')}
     data['basecamp'] = {k: old[k] for k in ('groups', 'metadata', 'fill', 'list_notes') if k in old}
     data['basecamp'].update(old.get('basecamp', {}))
@@ -359,8 +409,9 @@ def migrate(folder):
     body = yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=110)
     note = ('# Migrated from audit.json — fill in the remaining fields (object, legal, standard, language, nvda,\n'
             '# agents, login, mail, extras) or leave them to the defaults; check with audit_config.py check.\n')
-    open(path, 'w', encoding='utf-8').write(f'---\n{note}{body}---\n\n{prose}\n')
-    print(f'wrote {path} from audit.json (audit.json kept)')
+    open(path, 'w', encoding='utf-8', newline='\n').write(note + body)
+    shutil.copyfile(PROSE_TEMPLATE, prose_path)
+    print(f'wrote {path} and {PROSE} from audit.json (audit.json kept)')
 
 
 def mobile_summary(m):
@@ -430,6 +481,11 @@ def main():
             sys.exit(2)
         cfg = load(folder)
         missing, invalid, notes = problems(cfg)
+        here = os.path.basename(brief_path(folder))
+        if here == OLD:
+            notes.append(f'the brief is an older {OLD}; it works. `migrate` splits it into {NAME} and {PROSE}')
+        elif os.path.exists(os.path.join(folder, OLD)):
+            notes.append(f'{NAME} is used; the {OLD} in this folder is ignored')
         for n in notes:
             print('note:', n)
         if invalid:

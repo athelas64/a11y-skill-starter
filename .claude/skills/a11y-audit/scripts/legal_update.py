@@ -227,7 +227,7 @@ def main():
                  '| File | Act | Source and wording | Used for |', '|---|---|---|---|']
         for src, url, meta in index:
             lines.append(f"| [{src['file']}]({src['file']}) | {src['title']} | <{url}> — {meta} | {src['use']} |")
-        lines += ['', 'Brief values (`AUDIT.md` `legal:`): `WAD`, `SK-95/2019`, `SK-78/2020` (public sector) and `EAA`, `SK-EAA` (= 351/2022 Z. z.).',
+        lines += ['', 'Brief values (`audit.yaml` `legal:`): `WAD`, `SK-95/2019`, `SK-78/2020` (public sector) and `EAA`, `SK-EAA` (= 351/2022 Z. z.).',
                   'Enforcement: WAD — MIRRI SR (standard@mirri.gov.sk, see the MIRRI statement template); EAA — Slovenská obchodná inšpekcia.']
         open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 

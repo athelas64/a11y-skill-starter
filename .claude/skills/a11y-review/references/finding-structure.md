@@ -211,7 +211,7 @@ Záväzné termíny (podľa kandidátskeho slovenského prekladu WCAG 2.1 a smer
 | `functional` | funkčná chyba bez porušenia kritéria (nefunkčný odkaz, preklep, chybný preklad, chyba servera) | rovnaká štruktúra; riadok **Kritérium**: „bez porušenia kritéria úspešnosti — funkčná chyba“, v dopade, koho a ako zasahuje |
 | `other-legal` | zistenie z inej právnej oblasti (súhlas s cookies, GDPR) | rovnaká štruktúra; uvedie oblasť, nehodnotí právne dôsledky |
 
-Ktoré triedy sa kam publikujú, určuje `publish_classes` v zadaní (`AUDIT.md`).
+Ktoré triedy sa kam publikujú, určuje `publish_classes` v zadaní (`audit.yaml`).
 
 **Voliteľná oprava (`remark: optional`).** Niektoré zistenia sú v podstate dobrou praxou, ale dom ich vykazuje ako
 `failure` — napríklad navigácia alebo skupina odkazov, ktorá nie je označená ako zoznam (1.3.1). Takýto návrh má

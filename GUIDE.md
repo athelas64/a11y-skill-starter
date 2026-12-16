@@ -64,7 +64,7 @@ Checked: Campus Bikes
 Now look closer:
 
 1. Open `demo/broken.html` in your browser. Put the mouse away and try to book a bike with Tab and Enter only.
-2. Open `reports/broken/report.md` in a text editor and read it.
+2. Open `reports/broken/report.md` in [Zettlr](https://www.zettlr.com) or another Markdown editor and read it.
 3. Find **one barrier that the report does not mention**. There are five.
 4. Check the repaired page: `npm run check demo/fixed.html`. Compare the code of the two pages.
 
@@ -90,8 +90,18 @@ here."
 
 ## 5. See how it works
 
-Open the folder in a text editor such as VS Code. The skill is in `.claude/skills/a11y-check`. macOS hides folders that
-start with a dot: press **Cmd + Shift + .** in Finder to show them.
+The skill is in `.claude/skills/a11y-check`. It has two kinds of files:
+
+| Files | What they are | Open them in |
+|---|---|---|
+| `.md` | text in Markdown: instructions, reports, findings | [Zettlr](https://www.zettlr.com) (recommended), or VS Code |
+| `.mjs`, `.json`, `.html` | code and data | VS Code |
+
+**You cannot see `.claude`?** Its name starts with a dot, and some programs hide such folders:
+
+- **Finder on a Mac:** press **Cmd + Shift + .**
+- **Zettlr:** open **Preferences**, then **Advanced**, then **File Treatment**. In the row **Dot Files and Folders**, tick
+  **Display in file manager**. You can also open a file from Finder or File Explorer: right-click it, then **Open with**.
 
 This is what happens when you ask for the check:
 

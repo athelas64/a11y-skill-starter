@@ -1,6 +1,6 @@
 ---
 name: a11y-nvda
-description: Screen-reader testing with NVDA for accessibility audits — plan a scenario from the audit's evidence, drive NVDA unattended (or paired with the user) in Firefox and Chrome, verify the transcripts, run at most one narrow re-test, and hand quoted, line-numbered evidence to the findings. Use whenever the user asks to test with NVDA or a screen reader (čítač obrazovky), re-test a component with NVDA, check how something is announced, check language switching, skip links, menus, dialogs, iframes, autofill or PDFs with a screen reader — inside a full audit (called by a11y-audit, reads AUDIT.md) or on its own for a page, a component or a fix, without the full review.
+description: Screen-reader testing with NVDA for accessibility audits — plan a scenario from the audit's evidence, drive NVDA unattended (or paired with the user) in Firefox and Chrome, verify the transcripts, run at most one narrow re-test, and hand quoted, line-numbered evidence to the findings. Use whenever the user asks to test with NVDA or a screen reader (čítač obrazovky), re-test a component with NVDA, check how something is announced, check language switching, skip links, menus, dialogs, iframes, autofill or PDFs with a screen reader — inside a full audit (called by a11y-audit, reads audit.yaml) or on its own for a page, a component or a fix, without the full review.
 ---
 
 # a11y-nvda — screen-reader tests with NVDA
@@ -44,7 +44,7 @@ a11y-review; the automated audit is a11y-audit, which calls this skill when its 
 
 | Situation | What to do |
 |---|---|
-| Inside an audit (a11y-audit § 4, after the harness and the verification of candidates) | read the audit folder's `AUDIT.md` (`nvda:` block, `agents:` roles), plan from its `reports/` and `notes/candidates.md`, then the full sequence below |
+| Inside an audit (a11y-audit § 4, after the harness and the verification of candidates) | read the audit folder's `audit.yaml` (`nvda:` block, `agents:` roles), plan from its `reports/` and `notes/candidates.md`, then the full sequence below |
 | Standalone: one page, a component, a fix, a re-check | ask for the URL(s) and what to test, write a short scenario (same template), run it, verify, report — no brief needed; results go to the folder the user names (default: a new folder under `audits/`) |
 | Retest of published findings after fixes | a new first run in the retest folder (`round: first` — `round: retest` is only the escalation below), `run --only` for the subset: the to-dos whose verdict depends on speech, the components the fixes added, documents only where the developer asked. Acrobat stays a paired step |
 | Paired session (the user drives NVDA, you write the steps and read the log) | `references/protocol.md` → *Paired sessions* |

@@ -91,7 +91,10 @@ def audit_dir(t):
 
 def audit_language(t):
     try:
-        m = re.search(r'^language:\s*(\w+)', open(os.path.join(audit_dir(t), 'AUDIT.md'), encoding='utf-8').read(), re.M)
+        sys.path.insert(0, os.path.join(HERE, '..', '..', 'a11y-audit', 'scripts'))
+        from audit_config import brief_path
+        path = brief_path(audit_dir(t))
+        m = path and re.search(r'^language:\s*(\w+)', open(path, encoding='utf-8').read(), re.M)
         return m.group(1) if m else 'sk'
     except OSError:
         return 'sk'
@@ -158,7 +161,7 @@ def newest(pattern):
 
 
 def brief_ids(folder='.'):
-    """The audit brief's finding_ids block (AUDIT.md through a11y-audit's audit_config) and the brief itself."""
+    """The audit brief's finding_ids block (audit.yaml through a11y-audit's audit_config) and the brief itself."""
     sys.path.insert(0, os.path.join(HERE, '..', '..', 'a11y-audit', 'scripts'))
     from audit_config import load
     cfg = load(folder)
@@ -236,7 +239,7 @@ def embed_of(cfg):
 def assign(go):
     ids, cfg = brief_ids('.')
     if not ids.get('project') or not ids.get('target'):
-        raise SystemExit('the brief has no finding_ids.project / finding_ids.target — fill them in AUDIT.md first')
+        raise SystemExit('the brief has no finding_ids.project / finding_ids.target — fill them in first')
     code, proj = registry(ids['project'])
     tc, cycle = ids['target'], ids.get('cycle', 'R0')
     t = proj['targets'].get(tc)

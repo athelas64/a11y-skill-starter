@@ -1,6 +1,6 @@
 # Protocol — an Android app audit, phone and tablet
 
-`S` = this skill's `scripts`. Commands run **from the audit folder** (they read `AUDIT.md` and write relative to it).
+`S` = this skill's `scripts`. Commands run **from the audit folder** (they read `audit.yaml` and write relative to it).
 `<dev>` = `phone`, `tablet`, or an AVD name. Every phase runs on every device in `mobile.devices`; a finding that
 holds on both is one finding (front matter `devices: FFP, FFT`), not two.
 

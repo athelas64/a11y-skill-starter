@@ -7,7 +7,7 @@ The user stores a secret once, typing it into a hidden prompt (in Claude Code: p
     python audit_secrets.py check <audit-id> <name>        is it stored? (prints yes/no, never the value)
     python audit_secrets.py delete <audit-id> <name>
 
-AUDIT.md refers to it as  login.secrets.<name>: keyring:a11y/<audit-id>/<name>   (or env:<VARIABLE>).
+audit.yaml refers to it as  login.secrets.<name>: keyring:a11y/<audit-id>/<name>   (or env:<VARIABLE>).
 Scripts get the values as environment variables of a child process only:
     python audit_secrets.py run [folder] -- <command …>    each login.secrets entry → A11Y_SECRET_<NAME>
 Python callers: `from audit_secrets import resolve` → dict name → value (do not log it).
@@ -68,7 +68,7 @@ def main():
             if not v1 or v1 != v2:
                 raise SystemExit('empty or not the same — nothing stored')
             keyring.set_password(svc, name, v1)
-            print(f'stored as {svc}/{name}; in AUDIT.md: login.secrets.{name}: keyring:{svc}/{name}')
+            print(f'stored as {svc}/{name}; in the brief: login.secrets.{name}: keyring:{svc}/{name}')
         elif cmd == 'check':
             print('yes' if keyring.get_password(svc, name) is not None else 'no')
         else:

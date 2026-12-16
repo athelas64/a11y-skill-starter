@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Render GitHub issue titles and bodies (GitHub Markdown) from the finding drafts.
 
-Run in the audit folder (the brief's github block: AUDIT.md, or audit.json in older folders). Writes gh/<key>.title and gh/<key>.md.
+Run in the audit folder (the brief's github block: audit.yaml, or audit.json in older folders). Writes gh/<key>.title and gh/<key>.md.
   * title: github.title_prefix + the finding title without its criterion numbers
   * body: lead line, criterion line (Slovak names as in the templates, linked to W3C Understanding / ETSI), severity,
     the three sections, screenshots, footer (github.footer)

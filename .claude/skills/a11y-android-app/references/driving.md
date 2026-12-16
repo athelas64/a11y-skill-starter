@@ -10,7 +10,7 @@ it first; record the result here.
 - Several emulators run at once (`emulator-5554`, `emulator-5556` …). Phone and tablet images report the **same**
   product and model strings: identify a device by its AVD name, `adb -s <serial> emu avd name`. `android_drive.py
   devices` lists serial, AVD name and the form from the brief; every command takes an AVD name, a serial, or
-  `phone` / `tablet` (resolved through `AUDIT.md mobile.devices`). **verified**
+  `phone` / `tablet` (resolved through `audit.yaml mobile.devices`). **verified**
 - Play images are `user` builds: no root, `adb root` refuses, `sendevent` to `/dev/input` is denied by SELinux.
   **verified**
 - Git Bash rewrites arguments such as `/sdcard/…` into Windows paths. The scripts call adb from Python; for a typed

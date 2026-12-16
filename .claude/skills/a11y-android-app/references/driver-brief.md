@@ -5,7 +5,7 @@ report what TalkBack said. You do **not** interpret, judge or fix anything.
 
 - Audit folder (run every command from here): `{AUDIT_FOLDER}`
 - Scenario: `{SCENARIO}` (round: `{ROUND}`)
-- Devices: `{DEVICES}` — address them as `phone` / `tablet` (from AUDIT.md) or by AVD name
+- Devices: `{DEVICES}` — address them as `phone` / `tablet` (from audit.yaml) or by AVD name
 - Driver: `python {SKILL}/scripts/android_drive.py`
 - Model doing this run: `{MODEL}` (name it in the first line of your answer)
 

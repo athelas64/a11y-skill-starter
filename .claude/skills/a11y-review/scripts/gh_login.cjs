@@ -10,9 +10,9 @@ const path = require('path');
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 
-// The brief's github block: AUDIT.md through a11y-audit's audit_config.py (defaults applied); older folders: audit.json.
+// The brief's github block: audit.yaml (or an older AUDIT.md) through a11y-audit's audit_config.py; oldest folders: audit.json.
 function briefGithub() {
-  if (fs.existsSync('AUDIT.md')) {
+  if (fs.existsSync('audit.yaml') || fs.existsSync('AUDIT.md')) {
     const conf = path.join(__dirname, '..', '..', 'a11y-audit', 'scripts', 'audit_config.py');
     return JSON.parse(execFileSync('python', [conf, 'get', 'github', '.'], { encoding: 'utf8' }) || '{}');
   }

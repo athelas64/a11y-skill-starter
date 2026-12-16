@@ -12,7 +12,7 @@ description: >-
   accessibility audits", test with NVDA or a screen reader (čítač obrazovky), find WCAG violations, or prepare
   findings for Basecamp/GitHub — even if they only give a URL. Android apps (object: mobile — phone and tablet
   emulators, TalkBack) are tested through the a11y-android-app skill from the same brief. Every audit runs from a
-  brief, AUDIT.md, in its own folder (an empty folder gets the template copied in first). Writing up and publishing
+  brief, audit.yaml, in its own folder (an empty folder gets the template copied in first). Writing up and publishing
   is the a11y-review skill.
 ---
 
@@ -27,18 +27,20 @@ The output of this skill is a set of **verified** findings with evidence (engine
 screenshots) in the audit folder. Writing them up in the house structure and publishing them to Basecamp or GitHub
 is the job of the **a11y-review** skill, which reads what this skill produces.
 
-## 0. The brief — `AUDIT.md` in the audit folder, read before anything else
+## 0. The brief — `audit.yaml` and `instructions.md` in the audit folder, read before anything else
 
-Every audit runs in its own folder, and that folder carries the brief: **`AUDIT.md`** — a YAML block (object of
+Every audit runs in its own folder, and that folder carries the brief in two files: **`audit.yaml`** — the settings (object of
 testing, input, legal frame, standard and level, statement check, output channels, output language, NVDA, models
-for sub-agents, login, mail, extras) followed by the user's free-text instructions. `S = <skill>/scripts`:
+for sub-agents, login, mail, extras) — and **`instructions.md`** — the user's own words. `S = <skill>/scripts`:
 
 1. `python S/audit_config.py check` — validates the brief and prints a summary, or lists what is missing.
-2. **No `AUDIT.md`** (a new, empty folder): `python S/audit_config.py init` copies the template
-   (`assets/AUDIT.template.md`) into the folder. **Stop there** and ask the user to fill it in; continue when they
-   say it is ready. A folder with an older `audit.json`: `audit_config.py migrate` writes `AUDIT.md` from it.
+2. **No `audit.yaml`** (a new, empty folder): `python S/audit_config.py init` copies the two templates
+   (`assets/audit.template.yaml`, `assets/instructions.template.md`) into the folder. **Stop there** and ask the user to fill it in; continue when they
+   say it is ready. Until December 2026 both parts were one file, `AUDIT.md`; such
+   folders work as they are. `audit_config.py migrate` splits an `AUDIT.md` (or converts an even older `audit.json`) — only
+   when the user asks for it.
 3. **Honour what the brief says without asking again; ask only for the fields `check` lists as MISSING**, in one
-   round. Read the instructions part too — it can narrow or widen the scope.
+   round. Read `instructions.md` too — it can narrow or widen the scope.
 4. Things the brief cannot know are still agreed with the user: states that need them (qualified signing with an
    eID card), test data you are about to create on the target (keep a list, offer cleanup), and what already
    exists in the output channels (other auditors' issues) — re-checked right before publishing (a11y-review
@@ -244,7 +246,8 @@ After publishing, a11y-review runs the **final review** of everything published 
 
 | File | When to read |
 |---|---|
-| `assets/AUDIT.template.md` | the brief's template — every field with its default and allowed values |
+| `assets/audit.template.yaml` | the settings of the brief — every field with its default and allowed values |
+| `assets/instructions.template.md` | the free-text part of the brief |
 | `references/checks.md` | before judging harness output — coverage, criteria, false positives, decision rules |
 | `references/manual-tests.md` | when scripting interaction tests, e-mail, PDF and embedded-widget checks |
 | `references/evidence.md` | before capturing screenshots, redacting, or handing over to a11y-review |

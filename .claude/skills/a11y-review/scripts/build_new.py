@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """New-audit build: drafts/<NN-key>.md -> out/<key>.html|.title|.meta.json + out/_order.json + manifest.
 
-Run in the audit folder (needs the brief: AUDIT.md, or audit.json in older folders). For findings that do not exist in Basecamp yet — the counterpart of
+Run in the audit folder (needs the brief: audit.yaml, or audit.json in older folders). For findings that do not exist in Basecamp yet — the counterpart of
 build_notes.py, which merges drafts into existing intake to-dos. Screenshots are not embedded here; they are
 attached at create time (create_todos.py), so out/<key>.html is text only.
 

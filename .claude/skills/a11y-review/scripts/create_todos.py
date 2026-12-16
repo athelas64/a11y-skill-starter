@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """New audit -> Basecamp: create the to-do list, its description, groups and one to-do per finding.
 
-Run in the audit folder after build_new.py (needs the brief — AUDIT.md, or audit.json in older folders — out/ and
+Run in the audit folder after build_new.py (needs the brief — audit.yaml, or audit.json in older folders — out/ and
 list-notes.md). Progress is saved after
 every write in bc-state.json, so any phase can be re-run safely.
 
@@ -75,14 +75,14 @@ def fill(text, cfg):
         text = text.replace('{{%s}}' % k, v)
     left = re.findall(r'\{\{[A-Z_]+\}\}', text)
     if left:
-        raise SystemExit('unfilled placeholders %s — add them to basecamp.fill in AUDIT.md (audit.json: "fill")'
+        raise SystemExit('unfilled placeholders %s — add them to basecamp.fill in the brief (audit.json: "fill")'
                          % sorted(set(left)))
     return text
 
 
 def list_description(cfg):
     if not cfg.get('metadata'):
-        raise SystemExit('no basecamp.metadata in AUDIT.md (audit.json: "metadata") — the list description is built from it')
+        raise SystemExit('no basecamp.metadata in the brief (audit.json: "metadata") — the list description is built from it')
     rows = '\n'.join('<tr>\n<th class="lexxy-content__table-cell--header"><p>%s</p></th>\n<td><p>%s</p></td>\n</tr>'
                      % (escape(k), bn.render_inline(fill(v, cfg))) for k, v in cfg['metadata'])
     html = '<figure class="lexxy-content__table-wrapper" dir="auto"><table><tbody>\n%s\n</tbody></table></figure>' % rows

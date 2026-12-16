@@ -1,5 +1,5 @@
----
-# AUDIT.md — the brief for one accessibility audit. The a11y-audit skill reads this block before it does anything;
+# audit.yaml — the settings of one accessibility audit (YAML). What you want to say in your own words goes into
+# instructions.md next to it. Both together are the brief. The a11y-audit skill reads it before it does anything;
 # fields left empty are asked for once, the rest is honoured without asking. Check it with:
 #   python .claude/skills/a11y-audit/scripts/audit_config.py check
 # Never put passwords here: secrets live in the password store of your system (keyring), see login.
@@ -150,9 +150,3 @@ extras:
   search_sitemap: true   # functional search on large sites (50+ pages), sitemap present and current (2.4.5 + house rule)
   overlays: true         # detect accessibility overlays; report as bad practice and test with the overlay blocked
   skills: []             # further skills to call during the audit, e.g. [easy-to-read]
----
-
-# Instructions for this audit
-
-Write here, in your own words, what the brief above cannot say: priorities, areas to skip, flows that need care,
-people to notify, deadlines, what the client already knows. The skill reads this text as part of the brief.

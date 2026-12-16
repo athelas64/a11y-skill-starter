@@ -31,6 +31,9 @@ Open the project folder in your agent and say what you want:
 
 > Use the a11y-audit skill to audit https://example.org. Start with the brief.
 
+The brief is two files in the folder of the audit. `audit.yaml` holds the settings, for example the address, the standard and
+the language. `instructions.md` is for anything you want to say in your own words.
+
 > Use the a11y-statement skill to check the accessibility statement of https://example.org.
 
 > Use the a11y-nvda skill to run demo/nvda-scenario.json. Tell me what will happen before you start.

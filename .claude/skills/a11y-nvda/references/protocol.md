@@ -189,7 +189,7 @@ with a temporary profile, send real keys (SendInput — NVDA's hook sees them as
 from other applications* is on, the default), read the speech after every key, take screenshots, and clean up.
 You act as the screen-reader user: decide the next key from what NVDA said.
 
-**Ask first, then wait for the go.** Whether to use NVDA at all is asked in every audit (the audit brief, `AUDIT.md` `nvda.enabled`; standalone: the user's request). When
+**Ask first, then wait for the go.** Whether to use NVDA at all is asked in every audit (the audit brief, `audit.yaml` `nvda.enabled`; standalone: the user's request). When
 the user opted in, prepare everything that does not touch the desktop (links, test data, NVDA settings while it
 is closed), then stop and ask for an explicit go before the first `nvda-start` or `launch`: what will happen, for
 how long, that keyboard and mouse must stay untouched, and that nothing else may take the focus — update or

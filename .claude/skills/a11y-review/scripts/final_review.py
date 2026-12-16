@@ -23,7 +23,7 @@ import concurrent.futures as cf, datetime as dt, glob, json, os, re, subprocess,
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from audit_common import bc_api, bn, drafts, load_config  # noqa: E402
+from audit_common import bc_api, bn, brief_name, drafts, load_config  # noqa: E402
 from bcverify import text_of  # noqa: E402
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -235,7 +235,7 @@ def prepare(a):
             lines.append(f'- {ch}:{key} — {i}')
     lines += [''] + [f'- {n}' for n in notes] + ['', '## Evidence', ''] + [f'- `{p}/`' for p in evidence]
     ref = lambda name, skill='a11y-review': os.path.abspath(os.path.join(HERE, '..', '..', skill, 'references', name))
-    lines += ['- brief: `AUDIT.md` (groups, publish_classes, legal frame, language)',
+    lines += [f'- brief: {brief_name()} (groups, publish_classes, legal frame, language, the user\'s instructions)',
               f"- house structure, terminology, severity scale: `{ref('finding-structure.md' if lang == 'sk' else 'finding-structure-en.md')}`",
               f"- WCAG 2.2 criteria and the common failures from W3C: `{ref('wcag.json', 'a11y-check')}`",
               f"- known false positives and decision rules: `{ref('checks.md', 'a11y-audit')}`", '']
@@ -243,7 +243,7 @@ def prepare(a):
     nflags = sum(len(r[4]) for r in rows)
     print(f'{len(rows)} item(s) ({", ".join(f"{c} {sum(1 for r in rows if r[0] == c)}" for c in channels if any(r[0] == c for r in rows))}), '
           f'{nflags} mechanical flag(s) → {base}/brief.md')
-    print(f'\nLaunch ONE read-only sub-agent, model: {model} (from AUDIT.md agents.final_review — no need to ask).\nPrompt:\n'
+    print(f'\nLaunch ONE read-only sub-agent, model: {model} (from the brief, agents.final_review — no need to ask).\nPrompt:\n'
           f'  Read {os.path.abspath(os.path.join(base, "brief.md"))} and carry out the final review it describes. Read-only: '
           f'never write to Basecamp, GitHub or any file except {os.path.abspath(out_file)}.\nThen: python {os.path.join(HERE, "final_review.py")} check {out_file}')
 

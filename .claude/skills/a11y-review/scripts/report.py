@@ -3,7 +3,7 @@
 
     python report.py [--out out/report] [--docx] [--reference-doc template.docx] [--clauses-conditions …]
 
-Run in the audit folder. Reads AUDIT.md (title, language, publish_classes.report, output template:<path>, NVDA,
+Run in the audit folder. Reads audit.yaml (title, language, publish_classes.report, output template:<path>, NVDA,
 agents), drafts/NN-key.md (house structure), and whatever site-wide results exist: notes/statement-claims.md or
 statement.json, reports/_sitemap.json, reports/_links.json, the EN 301 549 clause table (a11y-audit clauses.py,
 conditions from --clauses-conditions or the brief's extras), notes/final-review-*.md. Findings are grouped by class

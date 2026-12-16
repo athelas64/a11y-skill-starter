@@ -22,7 +22,7 @@ You need a Basecamp account and a project where you may write. **Practise in a t
    ```
 
 2. Sign in: `basecamp auth login`. Check it: `basecamp projects list`.
-3. In the audit's `AUDIT.md`, add `basecamp` to `output:` and fill in the `basecamp:` block (project and list).
+3. In the audit's `audit.yaml`, add `basecamp` to `output:` and fill in the `basecamp:` block (project and list).
 
 Without Basecamp, leave `output: [markdown]`. The skill then writes the same findings into a report.
 

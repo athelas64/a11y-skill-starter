@@ -12,5 +12,5 @@ informative copies — the binding versions are the PDFs in the Zbierka zákonov
 | [eu-2019-882-eaa.md](eu-2019-882-eaa.md) | Smernica (EÚ) 2019/882 o požiadavkách na prístupnosť výrobkov a služieb (EAA) | <https://eur-lex.europa.eu/legal-content/SK/TXT/HTML/?uri=CELEX:32019L0882> — Pôvodné znenie aktu (CELEX 32019L0882), slovenská verzia; zmeny a korigendá over na EUR-Lex. | European Accessibility Act: scope (Art. 2), Annex I accessibility requirements, Annex V information on services. |
 | [eu-2018-1523-vzorove-vyhlasenie.md](eu-2018-1523-vzorove-vyhlasenie.md) | Vykonávacie rozhodnutie Komisie (EÚ) 2018/1523, ktorým sa stanovuje vzorové vyhlásenie o prístupnosti | <https://eur-lex.europa.eu/legal-content/SK/TXT/HTML/?uri=CELEX:32018D1523> — Pôvodné znenie aktu (CELEX 32018D1523), slovenská verzia; zmeny a korigendá over na EUR-Lex. | Model accessibility statement under the WAD (recitals: review at least once a year, statement on every page). |
 
-Brief values (`AUDIT.md` `legal:`): `WAD`, `SK-95/2019`, `SK-78/2020` (public sector) and `EAA`, `SK-EAA` (= 351/2022 Z. z.).
+Brief values (`audit.yaml` `legal:`): `WAD`, `SK-95/2019`, `SK-78/2020` (public sector) and `EAA`, `SK-EAA` (= 351/2022 Z. z.).
 Enforcement: WAD — MIRRI SR (standard@mirri.gov.sk, see the MIRRI statement template); EAA — Slovenská obchodná inšpekcia.

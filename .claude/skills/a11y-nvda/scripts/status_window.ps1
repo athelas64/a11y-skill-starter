@@ -68,7 +68,7 @@ $w = [Math]::Min($w, $wa.Width - 20); $h = [Math]::Min($h, $wa.Height - 20)
 $m = [int](10 * $scale)
 $x = $wa.X + $wa.Width - $w - $m
 $y = if ($second -and $scr -eq $second) { $wa.Y + $m } else { $wa.Y + $wa.Height - $h - $m }   # one screen: bottom-right
-$form.Text = 'NVDA test – stav'
+$form.Text = 'NVDA test – status'
 $form.FormBorderStyle = 'FixedToolWindow'
 $form.ShowInTaskbar = $false
 $form.TopMost = $true
@@ -130,23 +130,23 @@ $timer.Add_Tick({
     $state = if ($s) { $s.state } else { 'waiting' }
     if ($state -eq 'done') { if (-not $script:doneAt) { $script:doneAt = $now } } else { $script:doneAt = $null }
     if ($script:doneAt -and ($now - $script:doneAt).TotalMinutes -gt $CloseAfterDoneMin) { $timer.Stop(); $form.Close(); return }
-    if ($nvda) { Set-IfChanged $head 'NVDA test beží – nedotýkajte sa klávesnice ani myši'; if ($head.BackColor -ne $red) { $head.BackColor = $red } }
-    elseif ($state -eq 'done') { Set-IfChanged $head 'Hotovo – NVDA test skončil, počítač môžete používať'; if ($head.BackColor -ne $grey) { $head.BackColor = $grey } }
-    else { Set-IfChanged $head 'NVDA nebeží – čaká sa, počítač môžete používať'; if ($head.BackColor -ne $grey) { $head.BackColor = $grey } }
+    if ($nvda) { Set-IfChanged $head 'NVDA test is running – do not touch the keyboard or mouse'; if ($head.BackColor -ne $red) { $head.BackColor = $red } }
+    elseif ($state -eq 'done') { Set-IfChanged $head 'Done – the NVDA test has ended, you can use the computer'; if ($head.BackColor -ne $grey) { $head.BackColor = $grey } }
+    else { Set-IfChanged $head 'NVDA is not running – waiting, you can use the computer'; if ($head.BackColor -ne $grey) { $head.BackColor = $grey } }
     if ($s) {
       $bn = if ($s.browser) { $NAMES[[string]$s.browser] } else { $null }; if (-not $bn -and $s.browser) { $bn = [string]$s.browser }
       $parts = @()
       if ($bn) { $parts += ($(if ($s.browser_count) { "$bn $($s.browser_index)/$($s.browser_count)" } else { $bn })) }
-      if ($s.part) { $parts += ($(if ($s.part_count) { "časť $($s.part) ($($s.part_index)/$($s.part_count))" } else { "časť $($s.part)" })) }
+      if ($s.part) { $parts += ($(if ($s.part_count) { "part $($s.part) ($($s.part_index)/$($s.part_count))" } else { "part $($s.part)" })) }
       if ($s.scenario) { $parts += ($(if ($s.scenario_count) { "$($s.scenario) ($($s.scenario_index)/$($s.scenario_count))" } else { [string]$s.scenario })) }
-      Set-IfChanged $where ($(if ($parts.Count) { $parts -join '  ·  ' } else { 'pripravené' }))
+      Set-IfChanged $where ($(if ($parts.Count) { $parts -join '  ·  ' } else { 'ready' }))
       Set-IfChanged $what ([string]$s.scenario_title)
       $frac = if ($s.keys_total -gt 0) { [double]$s.keys_done / [double]$s.keys_total } else { 0 }
       if ([Math]::Abs($bar.Value - $frac) -gt 0.001) { $bar.Value = $frac; $bar.Invalidate() }
       $c = @()
-      if ($s.step) { $c += "krok $($s.step)" }
-      if ($s.keys_total -gt 0) { $c += "$($s.keys_done)/$($s.keys_total) kláves" }
-      if ($s.eta) { $c += "koniec okolo $($s.eta)" }
+      if ($s.step) { $c += "step $($s.step)" }
+      if ($s.keys_total -gt 0) { $c += "$($s.keys_done)/$($s.keys_total) keys" }
+      if ($s.eta) { $c += "ends at about $($s.eta)" }
       Set-IfChanged $count ($c -join '  ·  ')
       Set-IfChanged $note ([string]$s.note)
     }
@@ -166,7 +166,7 @@ $timer.Add_Tick({
       $last = if ($out.Count -gt $Lines) { $out.GetRange($out.Count - $Lines, $Lines) } else { $out }
       Set-IfChanged $speech (($last -join "`r`n"))
     }
-  } catch { Set-IfChanged $note ('chyba stavu: ' + $_.Exception.Message) }
+  } catch { Set-IfChanged $note ('status error: ' + $_.Exception.Message) }
 })
 $form.Add_Shown({ $timer.Start() })
 $form.Add_FormClosed({ $timer.Stop(); [System.Windows.Forms.Application]::ExitThread() })

@@ -17,9 +17,12 @@ teacher before the class. You can work in a pair.
 1. **Google Chrome**: <https://www.google.com/chrome/>. On a PC, Microsoft Edge is enough. Safari and Firefox are not.
 2. **Node.js**, the version marked **LTS**: <https://nodejs.org/>. Keep the suggested settings. On a PC, leave the box
    about "tools for native modules" empty.
-3. **Visual Studio Code**, a text editor: <https://code.visualstudio.com/>.
+3. **Visual Studio Code**, an editor for code: <https://code.visualstudio.com/>.
 4. **GitHub Desktop**: <https://desktop.github.com/>. You also need a free account: <https://github.com/signup>. Sign in to
    GitHub Desktop with it.
+5. **Zettlr**, the recommended editor for Markdown (`.md`) files: <https://www.zettlr.com/download>. It is free and open
+   source. On a Mac with an M chip, choose **ARM64**. If you use a screen reader, stay with Visual Studio Code: there is an
+   [open report](https://github.com/Zettlr/Zettlr/issues/5411) that the file list of Zettlr is silent.
 
 ## 3. Install an AI agent (one of these)
 

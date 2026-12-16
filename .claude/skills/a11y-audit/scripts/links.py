@@ -6,7 +6,7 @@ target, 1.2.2 for a missing caption track).
                     [--max-requests 0] [--variants 5] [--delay 0.3] [--reports reports] [--auth state.json]
                     [--json reports/_links.json] [--brief <audit folder>]
 
-Settings come from the brief (`extras.broken_links` in AUDIT.md of the current folder, or --brief) and the command
+Settings come from the brief (`extras.broken_links` in audit.yaml of the current folder, or --brief) and the command
 line overrides them; the start URL defaults to the brief's input.url. `--external` is the old spelling of --tier 2.
 
 Tiers (each one includes the tiers below it):
@@ -319,8 +319,8 @@ def main():
     pos = [x for i, x in enumerate(a) if not x.startswith('--') and (i == 0 or a[i - 1] not in valued)]
     bl, start = dict(BROKEN_LINKS_DEFAULT), (pos[0] if pos else None)
     folder = opt('--brief', '.')
-    if os.path.exists(os.path.join(folder, 'AUDIT.md')):
-        from audit_config import load
+    from audit_config import brief_path, load
+    if brief_path(folder):
         cfg = load(folder)
         bl = cfg['extras']['broken_links']
         start = start or cfg['input'].get('url')

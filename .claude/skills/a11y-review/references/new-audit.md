@@ -6,8 +6,9 @@ exist yet. Mode A (existing intake to-dos) is in SKILL.md.
 ## Folder layout (the audit folder is the working directory for every script)
 
 ```
-AUDIT.md              the brief (a11y-audit's assets/AUDIT.template.md) — the only place for ids and conventions;
-                      older folders: audit.json (below), read when there is no AUDIT.md
+audit.yaml            the settings of the brief (a11y-audit's assets/audit.template.yaml) — the only place for ids and
+                      conventions; older folders: AUDIT.md, or audit.json (below)
+instructions.md       the user's own words — the other half of the brief
 list-notes.md         text under the metadata table of the list description
 drafts/NN-key.md      one finding per file (or drafts/_batch*.md, split automatically)
 shots/<key>/*.png     evidence screenshots, offending element marked with a white + black ring (a11y-audit's shots step)
@@ -18,9 +19,9 @@ snapshots/            list snapshots before every description rewrite
 bc-state.json         ids of the list, groups and created to-dos (resume state)
 ```
 
-## The brief: AUDIT.md (older folders: audit.json)
+## The brief: audit.yaml (older folders: AUDIT.md or audit.json)
 
-New audits keep these settings in the `basecamp:` and `github:` blocks of `AUDIT.md` (groups, metadata, fill and
+New audits keep these settings in the `basecamp:` and `github:` blocks of `audit.yaml` (groups, metadata, fill and
 list_notes sit inside `basecamp:`); `audit_config.py migrate` converts an existing `audit.json`. The scripts see
 the same shape either way. The older format:
 
@@ -125,5 +126,5 @@ tags: security                 # optional, Basecamp boosts besides the severity 
    instead. New findings: add a draft, `build_new.py`, `create_todos.py todos` (appends to the group), then
    `basecamp todos position <id> --to <n> --in <project>` to put it in severity order. After either, `boost_tags.py`
    (a changed severity replaces the dot). List description changes:
-   edit list-notes.md / AUDIT.md, `create_todos.py listdesc` (snapshots first). No per-audit apply scripts are needed
+   edit list-notes.md / audit.yaml, `create_todos.py listdesc` (snapshots first). No per-audit apply scripts are needed
    any more.

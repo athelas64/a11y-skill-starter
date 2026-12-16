@@ -4,7 +4,7 @@
 #   python <skill>/scripts/android_drive.py run talkback/scenario.yaml [--only S01-start,S02-…]
 app: sk.example            # package (default: mobile.app of the brief)
 round: first               # first | retest  (one re-test per audit; talkback/state.json records it)
-devices: [phone, tablet]   # default for every scenario: phone | tablet (from AUDIT.md) or AVD names
+devices: [phone, tablet]   # default for every scenario: phone | tablet (from audit.yaml) or AVD names
 scenarios:
   - id: S01-start-language
     why: catalogue 1 — mandatory

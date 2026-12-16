@@ -29,7 +29,7 @@ Findings are written and published by **a11y-review**; the brief and the overall
 | Situation | What to do |
 |---|---|
 | **Setup** — a new or wiped AVD | `references/device-setup.md`: the user creates and starts the AVD, signs in to Play, installs the app; you run `android_setup.py check / apply`, then the TalkBack settings adb cannot change |
-| **Inside an audit** (a11y-audit, `object: mobile`) | read `AUDIT.md` (`mobile:`, `agents.talkback_*`), then `references/protocol.md`: devices → Phase A (TalkBack off) → Phase B (TalkBack runs) → drafts |
+| **Inside an audit** (a11y-audit, `object: mobile`) | read `audit.yaml` (`mobile:`, `agents.talkback_*`), then `references/protocol.md`: devices → Phase A (TalkBack off) → Phase B (TalkBack runs) → drafts |
 | **Standalone** — one screen, one fix, a re-check | ask which app, device and screen; a short scenario (same template), run, verify, report into the folder the user names (default: a new folder under `audits/`) |
 
 The skill never creates, starts, wipes or reinstalls an AVD, and never changes a device the brief does not name.

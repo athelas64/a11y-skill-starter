@@ -34,7 +34,7 @@
     python android_drive.py [DEV] run SCENARIO.yaml [--only ID,...] [--continue] [--state talkback/state.json]
 
 DEV = AVD name (Medium_Phone), serial (emulator-5556), or phone|tablet: the device of that form in the brief
-(AUDIT.md mobile.devices) when run from an audit folder. Verified on API 37 emulators, 2026-10-10:
+(audit.yaml mobile.devices) when run from an audit folder. Verified on API 37 emulators, 2026-10-10:
 references/driving.md says what works and what does not.
 """
 import hashlib
@@ -79,7 +79,11 @@ def adb(*args, binary=False, check=False):
 
 
 def brief(folder='.'):
-    """The YAML block of AUDIT.md in the current folder ({} when there is none)."""
+    """The settings in audit.yaml of the current folder, or in the YAML block of an older AUDIT.md ({} when there is none)."""
+    p = os.path.join(folder, 'audit.yaml')
+    if os.path.exists(p):
+        import yaml
+        return yaml.safe_load(open(p, encoding='utf-8-sig')) or {}
     p = os.path.join(folder, 'AUDIT.md')
     if not os.path.exists(p):
         return {}
@@ -114,7 +118,7 @@ def resolve(name):
     if name in ('phone', 'tablet'):
         hits = [d for d in brief_devices() if d.get('form') == name]
         if len(hits) != 1:
-            sys.exit(f'{name}: the brief (AUDIT.md mobile.devices) must name exactly one {name}; found {len(hits)}')
+            sys.exit(f'{name}: the brief (mobile.devices) must name exactly one {name}; found {len(hits)}')
         name = hits[0].get('serial') or hits[0].get('name')
     if name in devs:
         return name
@@ -471,7 +475,7 @@ def tapt(dev, text, force=False):
 
 
 def app_of(args):
-    return args[0] if args else ((brief().get('mobile') or {}).get('app') or sys.exit('no package: pass PKG or set mobile.app in AUDIT.md'))
+    return args[0] if args else ((brief().get('mobile') or {}).get('app') or sys.exit('no package: pass PKG or set mobile.app in the brief'))
 
 
 def act(dev, cmd, a, bypass=False):
@@ -562,7 +566,7 @@ def run(path, device=None, only=None, cont=False, state_file='talkback/state.jso
     pick = set(x for x in (only or '').split(',') if x)
     app = sc.get('app') or (brief().get('mobile') or {}).get('app')
     if not app:
-        sys.exit('no app: set `app:` in the scenario or mobile.app in AUDIT.md')
+        sys.exit('no app: set `app:` in the scenario or mobile.app in the brief')
     out_dir = sc.get('transcripts') or os.path.join('reports', 'talkback')
     for scn in sc.get('scenarios') or []:
         if pick and scn.get('id') not in pick:

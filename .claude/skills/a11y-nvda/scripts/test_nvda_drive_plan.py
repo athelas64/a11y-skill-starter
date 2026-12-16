@@ -81,5 +81,24 @@ check('no until → go on', D.until_missed({'keys': ['tab']}, 'done'), False)
 check('plus = numpad +', D._vk('plus')[0], 0x6B)
 check('numpadplus', D._vk('numpadplus')[0], 0x6B)
 
+# 8 pages: a path on the site, a full address, a local file, a host without a scheme; JSON scenarios
+import json, os, tempfile  # noqa: E402
+check('page: path', D.page_url('https://example.org', '/a'), 'https://example.org/a')
+check('page: full address', D.page_url('https://example.org', 'http://other.org/b'), 'http://other.org/b')
+check('page: host without a scheme stays', D.page_url('', 'example.org/b'), 'example.org/b')
+with tempfile.TemporaryDirectory() as d:
+    f = os.path.join(d, 'page.html')
+    open(f, 'w').close()
+    check('page: local file', D.page_url('', f).startswith('file:///') and D.page_url('', f).endswith('page.html'), True)
+    js = os.path.join(d, 's.json')
+    with open(js, 'w', encoding='utf-8') as h:
+        json.dump({'title': 'čítač'}, h, ensure_ascii=False)
+    check('JSON scenario', D.load_yaml(js), {'title': 'čítač'})
+    try:
+        D.page_url('', os.path.join(d, 'missing.html'))
+        check('page: missing file refused', False, True)
+    except SystemExit:
+        check('page: missing file refused', True, True)
+
 print(f'\n{"all passed" if not fails else f"{fails} FAILED"}')
 sys.exit(1 if fails else 0)
